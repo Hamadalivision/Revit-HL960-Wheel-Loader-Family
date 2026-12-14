@@ -1,0 +1,240 @@
+Parameter,Instance/Type,Group,Spec,Formula,ANSORI HL960 - 3.0 m3 GP bucket,ANSORI HL960 - 3.3 m3 GP bucket,ANSORI HL960 - 3.6 m3 GP bucket
+Articulation_Angle,Instance,Constraints,angle,,0.0,0.0,0.0
+Articulation_Pivot_Height,Instance,Constraints,length,,0.96,0.96,0.96
+Bucket_Tilt_Angle,Instance,Constraints,angle,,47.0,47.0,47.0
+Cabin_Height,Instance,Constraints,length,,1.75,1.75,1.75
+Cabin_Length,Instance,Constraints,length,,1.6,1.6,1.6
+Cabin_Width,Instance,Constraints,length,,1.5,1.5,1.5
+Configuration_Preset,Instance,Constraints,spec.int64,,0,0,0
+Engine_Compartment_Length,Instance,Constraints,length,,1.17,1.17,1.17
+Front_Axle_Position,Instance,Constraints,length,,1.65,1.65,1.65
+Front_Track_Width,Instance,Constraints,length,,2.16,2.16,2.16
+Front_Tyre_Diameter,Instance,Constraints,length,,1.615,1.615,1.615
+Ground_Clearance,Instance,Constraints,length,,0.41,0.41,0.41
+Lift_Angle,Instance,Constraints,angle,,-33.9924,-33.9924,-33.9924
+Loader_Arm_Length,Instance,Constraints,length,,2.835,2.835,2.835
+Rear_Axle_Position,Instance,Constraints,length,,1.65,1.65,1.65
+Rear_Counterweight_Length,Instance,Constraints,length,,0.45,0.45,0.45
+Rear_Track_Width,Instance,Constraints,length,,2.16,2.16,2.16
+Rear_Tyre_Diameter,Instance,Constraints,length,,1.615,1.615,1.615
+Rim_Diameter,Instance,Constraints,length,,0.635,0.635,0.635
+Tyre_Width,Instance,Constraints,length,,0.597,0.597,0.597
+Bucket_Capacity,Instance,Data,volume,Bucket_Struck_Capacity + BkInnerW * BkStrike * BkStrike / 8 - BkStrike * BkStrike * BkStrike / 24,3.002,3.3025,3.6013
+Bucket_Position,Instance,Data,length,KTipz,1.2234,1.26,1.2965
+Left_Lift_Cylinder_Extension,Instance,Data,length,Lift_Cylinder_Extension,0.0209,0.0209,0.0209
+Lift_Cylinder_Extension,Instance,Data,length,LiftCylL - 1450.6 mm,0.0209,0.0209,0.0209
+Loader_Arm_Height,Instance,Data,length,KBz,0.465,0.465,0.465
+Loader_Arm_Position,Instance,Data,length,KBx,3.2005,3.2005,3.2005
+Operating_Weight_Reference,Type,Data,mass,,18900.0,18900.0,18900.0
+Overall_Height,Instance,Data,length,TopMost11,3.58,3.58,3.58
+Overall_Length,Instance,Data,length,FrontMostX + RearMostX,7.9867,8.0208,8.0549
+Overall_Width,Instance,Data,length,"if(Width_Over_Tyres > Bucket_Width, Width_Over_Tyres, Bucket_Width)",2.9,2.9,2.9
+Right_Lift_Cylinder_Extension,Instance,Data,length,Lift_Cylinder_Extension,0.0209,0.0209,0.0209
+Steering_Cylinder_Extension,Instance,Data,length,SteerLenL - 1123.6 mm,0.3341,0.3341,0.3341
+Tilt_Cylinder_Extension,Instance,Data,length,TiltCylL - 1183.1 mm,0.4943,0.4943,0.4943
+Wheelbase,Instance,Data,length,Front_Axle_Position + Rear_Axle_Position,3.3,3.3,3.3
+Bucket_Depth,Type,Dimensions,length,,1.31,1.36,1.41
+Bucket_Height,Type,Dimensions,length,,1.163,1.21,1.252
+Bucket_Width,Type,Dimensions,length,,2.9,2.9,2.9
+Default Elevation,Type,Constraints,length,,0.0,0.0,0.0
+Tread_Depth,Instance,Constraints,length,,0.045,0.045,0.045
+Angle90,Instance,Data,angle,,90.0,90.0,90.0
+ArtDim,Instance,Data,angle,Angle90 - ArtEff,90.0,90.0,90.0
+ArtEff,Instance,Data,angle,"if(ArtSel > Articulation_Angle_Max, Articulation_Angle_Max, if(ArtSel < Articulation_Angle_Min, Articulation_Angle_Min, ArtSel))",0.0,0.0,0.0
+ArtSel,Instance,Data,angle,"if(Configuration_Preset = 1, Preset1_Artic, if(Configuration_Preset = 2, Preset2_Artic, if(Configuration_Preset = 3, Preset3_Artic, if(Configuration_Preset = 4, Preset4_Artic, if(Configuration_Preset = 5, Preset5_Artic, if(Configuration_Preset = 6, Preset6_Artic, if(Configuration_Preset = 7, Preset7_Artic, if(Configuration_Preset = 8, Preset8_Artic, if(Configuration_Preset = 9, Preset9_Artic, if(Configuration_Preset = 10, Preset10_Artic, Articulation_Angle))))))))))",0.0,0.0,0.0
+Articulation_Angle_Max,Instance,Data,angle,,40.0,40.0,40.0
+Articulation_Angle_Min,Instance,Data,angle,Articulation_Angle_Max * (0 - 1),-40.0,-40.0,-40.0
+BkAng,Instance,Data,angle,"if(BkSel > BkMaxA, BkMaxA, if(BkSel < BkLo, BkLo, BkSel))",47.0,47.0,47.0
+BkGround,Instance,Data,angle,"atan(400 mm / (Bucket_Depth + 100 mm)) - asin(if(BkPinZ / BkRho > 1, 1, BkPinZ / BkRho))",-2.6598,-2.5675,-2.4814
+BkInnerW,Instance,Data,length,Bucket_Width - 50 mm,2.85,2.85,2.85
+BkKnee1,Instance,Data,angle,,-16.0,-16.0,-16.0
+BkKnee2,Instance,Data,angle,,-4.0,-4.0,-4.0
+BkLift0,Instance,Data,angle,,-35.5921,-35.5921,-35.5921
+BkLo,Instance,Data,angle,"if(BkGround > BkMinA, BkGround, BkMinA)",-2.6598,-2.5675,-2.4814
+BkMaxA,Instance,Data,angle,"if(LiftAng < Lift_Angle_Carry, Rollback_At_Ground + (LiftAng - BkLift0) * 3.125618, if(LiftAng < BkKnee1, Rollback_At_Carry - (LiftAng - Lift_Angle_Carry) * 0.416843, if(LiftAng < BkKnee2, Rollback_Mid, if(Rollback_Mid + (LiftAng - BkKnee2) * 0.5 > Rollback_Max_Raised, Rollback_Max_Raised, Rollback_Mid + (LiftAng - BkKnee2) * 0.5))))",47.0,47.0,47.0
+BkMinA,Instance,Data,angle,"if(Dump_Angle_Low - (LiftAng - BkLift0) * 0.17 < Dump_Angle_Max, Dump_Angle_Max, Dump_Angle_Low - (LiftAng - BkLift0) * 0.17)",-43.2719,-43.2719,-43.2719
+BkPinZ,Instance,Data,length,2050 mm + Loader_Arm_Length * sin(LiftAng),0.465,0.465,0.465
+BkRho,Instance,Data,length,sqrt((Bucket_Depth + 100 mm) * (Bucket_Depth + 100 mm) + 160 mm * 1000 mm),1.4656,1.5138,1.5621
+BkSel,Instance,Data,angle,"if(Configuration_Preset = 1, Preset1_Bucket, if(Configuration_Preset = 2, Preset2_Bucket, if(Configuration_Preset = 3, Preset3_Bucket, if(Configuration_Preset = 4, Preset4_Bucket, if(Configuration_Preset = 5, Preset5_Bucket, if(Configuration_Preset = 6, Preset6_Bucket, if(Configuration_Preset = 7, Preset7_Bucket, if(Configuration_Preset = 8, Preset8_Bucket, if(Configuration_Preset = 9, Preset9_Bucket, if(Configuration_Preset = 10, Preset10_Bucket, Bucket_Tilt_Angle))))))))))",47.0,47.0,47.0
+BkStrike,Instance,Data,length,sqrt(310 mm * 310 mm + (BkTopIn + 375 mm) * (BkTopIn + 375 mm)),1.1505,1.1959,1.2365
+BkTopIn,Instance,Data,length,BkTopOut - 30 mm,0.733,0.78,0.822
+BkTopOut,Instance,Data,length,Bucket_Height - 400 mm,0.763,0.81,0.852
+Bucket_Reach_From_Pivot,Instance,Data,length,KTipx,4.4547,4.4888,4.5229
+Bucket_Struck_Capacity,Instance,Data,volume,(Bucket_Depth * BkTopIn + 0.375 * 1000 mm * Bucket_Depth - 0.52 * 1000 mm * BkTopIn - 0.160205 * 1000 mm * 1000 mm) * BkInnerW,2.5938,2.8642,3.1354
+Cab_Roof_Height,Instance,Data,length,1700 mm + Cabin_Height,3.45,3.45,3.45
+Dump_Angle_Low,Instance,Data,angle,,-43.0,-43.0,-43.0
+Dump_Angle_Max,Instance,Data,angle,,-50.0,-50.0,-50.0
+EZ_BoomLength,Instance,Data,length,Loader_Arm_Length,2.835,2.835,2.835
+EZ_CabEyeHeight,Instance,Data,length,1700 mm + 1150 mm,2.85,2.85,2.85
+EZ_HasAntiDropDevice,Instance,Data,spec.bool,,0,0,0
+EZ_MachineHeight,Instance,Data,length,Cab_Roof_Height,3.45,3.45,3.45
+EZ_MachineLength,Instance,Data,length,Overall_Length,7.9867,8.0208,8.0549
+EZ_MachineWidth,Instance,Data,length,Overall_Width,2.9,2.9,2.9
+EZ_MaxHeight,Instance,Data,length,Overall_Height,3.58,3.58,3.58
+EZ_MaxReach,Instance,Data,length,FrontMostX,4.4547,4.4888,4.5229
+EZ_TailSwingRadius,Instance,Data,length,RearMostX,3.532,3.532,3.532
+EZ_TurningRadius,Instance,Data,length,,5.725,5.725,5.725
+Envelope_Radius,Instance,Data,length,"if(FrontMostX > RearMostX, FrontMostX, RearMostX)",4.4547,4.4888,4.5229
+FrBkSt,Instance,Data,length,KBx + (Bucket_Depth - 330 mm) * cos(BkAng) - (BkTopOut + 60 mm) * sin(BkAng),3.267,3.2667,3.2701
+FrBkTop,Instance,Data,length,KBx + (Bucket_Depth - 250 mm) * cos(BkAng) - BkTopOut * sin(BkAng),3.3654,3.3652,3.3685
+FrFender,Instance,Data,length,Front_Axle_Position + 894.5 mm,2.5445,2.5445,2.5445
+FrontMost1,Instance,Data,length,"if(KTipx > FrBkTop, KTipx, FrBkTop)",4.4547,4.4888,4.5229
+FrontMost2,Instance,Data,length,"if(FrontMost1 > FrBkSt, FrontMost1, FrBkSt)",4.4547,4.4888,4.5229
+FrontMost3,Instance,Data,length,"if(FrontMost2 > (KDx + 120 mm), FrontMost2, (KDx + 120 mm))",4.4547,4.4888,4.5229
+FrontMost4,Instance,Data,length,"if(FrontMost3 > FrFender, FrontMost3, FrFender)",4.4547,4.4888,4.5229
+FrontMost5,Instance,Data,length,"if(FrontMost4 > 2460 mm, FrontMost4, 2460 mm)",4.4547,4.4888,4.5229
+FrontMostX,Instance,Data,length,FrontMost5,4.4547,4.4888,4.5229
+KBx,Instance,Data,length,850 mm + Loader_Arm_Length * cos(LiftAng),3.2005,3.2005,3.2005
+KBz,Instance,Data,length,2050 mm + Loader_Arm_Length * sin(LiftAng),0.465,0.465,0.465
+KDx,Instance,Data,length,KBx + 0 mm * cos(BkAng) - 578.5 mm * sin(BkAng),2.7774,2.7774,2.7774
+KDz,Instance,Data,length,KBz + 0 mm * sin(BkAng) + 578.5 mm * cos(BkAng),0.8595,0.8595,0.8595
+KEa,Instance,Data,length,(768.2 mm * 768.2 mm - 1600 mm * 1600 mm + KRDd * KRDd) / (2 * KRDd),-0.2571,-0.2571,-0.2571
+KEh,Instance,Data,length,sqrt(abs(768.2 mm * 768.2 mm - KEa * KEa)),0.7239,0.7239,0.7239
+KEx,Instance,Data,length,KRx + KEa * KRDx / KRDd + KEh * KRDz / KRDd,1.4342,1.4342,1.4342
+KEz,Instance,Data,length,KRz + KEa * KRDz / KRDd - KEh * KRDx / KRDd,1.7288,1.7288,1.7288
+KFx,Instance,Data,length,KBx + 1000 mm * cos(BkAng),3.8825,3.8825,3.8825
+KFz,Instance,Data,length,KBz + 1000 mm * sin(BkAng),1.1964,1.1964,1.1964
+KKx,Instance,Data,length,KRx + -0.494418 * (KEx - KRx) - -0.451015 * (KEz - KRz),2.4985,2.4985,2.4985
+KKz,Instance,Data,length,KRz + -0.451015 * (KEx - KRx) + -0.494418 * (KEz - KRz),2.2813,2.2813,2.2813
+KLEx,Instance,Data,length,850 mm + 1500 mm * cos(LiftAng) + 180 mm * sin(LiftAng),1.993,1.993,1.993
+KLEz,Instance,Data,length,2050 mm + 1500 mm * sin(LiftAng) - 180 mm * cos(LiftAng),1.0621,1.0621,1.0621
+KRDd,Instance,Data,length,sqrt(KRDx * KRDx + KRDz * KRDz),1.1698,1.1698,1.1698
+KRDx,Instance,Data,length,KDx - KRx,0.5883,0.5883,0.5883
+KRDz,Instance,Data,length,KDz - KRz,-1.0111,-1.0111,-1.0111
+KRx,Instance,Data,length,850 mm + 1210.6 mm * cos(LiftAng) - 600 mm * sin(LiftAng),2.1892,2.1892,2.1892
+KRz,Instance,Data,length,2050 mm + 1210.6 mm * sin(LiftAng) + 600 mm * cos(LiftAng),1.8706,1.8706,1.8706
+KTipx,Instance,Data,length,KBx + (Bucket_Depth + 100 mm) * cos(BkAng) + 400 mm * sin(BkAng),4.4547,4.4888,4.5229
+KTipz,Instance,Data,length,KBz + (Bucket_Depth + 100 mm) * sin(BkAng) - 400 mm * cos(BkAng),1.2234,1.26,1.2965
+LiftAng,Instance,Data,angle,"if(LiftSel > Lift_Angle_Max, Lift_Angle_Max, if(LiftSel < Lift_Angle_Min, Lift_Angle_Min, LiftSel))",-33.9924,-33.9924,-33.9924
+LiftCylL,Instance,Data,length,sqrt((KLEx - 550 mm) * (KLEx - 550 mm) + (KLEz - 1350 mm) * (KLEz - 1350 mm)),1.4715,1.4715,1.4715
+LiftSel,Instance,Data,angle,"if(Configuration_Preset = 1, Preset1_Lift, if(Configuration_Preset = 2, Preset2_Lift, if(Configuration_Preset = 3, Preset3_Lift, if(Configuration_Preset = 4, Preset4_Lift, if(Configuration_Preset = 5, Preset5_Lift, if(Configuration_Preset = 6, Preset6_Lift, if(Configuration_Preset = 7, Preset7_Lift, if(Configuration_Preset = 8, Preset8_Lift, if(Configuration_Preset = 9, Preset9_Lift, if(Configuration_Preset = 10, Preset10_Lift, Lift_Angle))))))))))",-33.9924,-33.9924,-33.9924
+Lift_Angle_Carry,Instance,Data,angle,,-33.9924,-33.9924,-33.9924
+Lift_Angle_Max,Instance,Data,angle,,46.4578,46.4578,46.4578
+Lift_Angle_Min,Instance,Data,angle,asin((400 mm - 2050 mm) / Loader_Arm_Length),-35.5921,-35.5921,-35.5921
+Preset10_Artic,Instance,Data,angle,,-40.0,-40.0,-40.0
+Preset10_Bucket,Instance,Data,angle,,47.0,47.0,47.0
+Preset10_Lift,Instance,Data,angle,,-33.9924,-33.9924,-33.9924
+Preset1_Artic,Instance,Data,angle,,0.0,0.0,0.0
+Preset1_Bucket,Instance,Data,angle,,0.0,0.0,0.0
+Preset1_Lift,Instance,Data,angle,,-35.5921,-35.5921,-35.5921
+Preset2_Artic,Instance,Data,angle,,0.0,0.0,0.0
+Preset2_Bucket,Instance,Data,angle,,10.0,10.0,10.0
+Preset2_Lift,Instance,Data,angle,,0.0,0.0,0.0
+Preset3_Artic,Instance,Data,angle,,0.0,0.0,0.0
+Preset3_Bucket,Instance,Data,angle,,40.0,40.0,40.0
+Preset3_Lift,Instance,Data,angle,,46.4578,46.4578,46.4578
+Preset4_Artic,Instance,Data,angle,,0.0,0.0,0.0
+Preset4_Bucket,Instance,Data,angle,,47.0,47.0,47.0
+Preset4_Lift,Instance,Data,angle,,-33.9924,-33.9924,-33.9924
+Preset5_Artic,Instance,Data,angle,,0.0,0.0,0.0
+Preset5_Bucket,Instance,Data,angle,,-25.0,-25.0,-25.0
+Preset5_Lift,Instance,Data,angle,,46.4578,46.4578,46.4578
+Preset6_Artic,Instance,Data,angle,,0.0,0.0,0.0
+Preset6_Bucket,Instance,Data,angle,,42.0,42.0,42.0
+Preset6_Lift,Instance,Data,angle,,-35.5921,-35.5921,-35.5921
+Preset7_Artic,Instance,Data,angle,,0.0,0.0,0.0
+Preset7_Bucket,Instance,Data,angle,,-50.0,-50.0,-50.0
+Preset7_Lift,Instance,Data,angle,,46.4578,46.4578,46.4578
+Preset8_Artic,Instance,Data,angle,,0.0,0.0,0.0
+Preset8_Bucket,Instance,Data,angle,,47.0,47.0,47.0
+Preset8_Lift,Instance,Data,angle,,-33.9924,-33.9924,-33.9924
+Preset9_Artic,Instance,Data,angle,,40.0,40.0,40.0
+Preset9_Bucket,Instance,Data,angle,,47.0,47.0,47.0
+Preset9_Lift,Instance,Data,angle,,-33.9924,-33.9924,-33.9924
+RearMostX,Instance,Data,length,300 mm + Cabin_Length + Engine_Compartment_Length + Rear_Counterweight_Length + 12 mm,3.532,3.532,3.532
+Rollback_At_Carry,Instance,Data,angle,,47.0,47.0,47.0
+Rollback_At_Ground,Instance,Data,angle,,42.0,42.0,42.0
+Rollback_Max_Raised,Instance,Data,angle,,60.0,60.0,60.0
+Rollback_Mid,Instance,Data,angle,,39.5,39.5,39.5
+SFLx,Instance,Data,length,100 mm * cos(ArtEff) - 500 mm * sin(ArtEff),0.1,0.1,0.1
+SFLy,Instance,Data,length,100 mm * sin(ArtEff) + 500 mm * cos(ArtEff),0.5,0.5,0.5
+SFRx,Instance,Data,length,100 mm * cos(ArtEff) + 500 mm * sin(ArtEff),0.1,0.1,0.1
+SFRy,Instance,Data,length,100 mm * sin(ArtEff) - 500 mm * cos(ArtEff),-0.5,-0.5,-0.5
+Show_Capacity_Volume,Instance,Data,spec.bool,,0,0,0
+SteerLenL,Instance,Data,length,sqrt((SFLx + SteerRX) * (SFLx + SteerRX) + (SFLy - SteerRY) * (SFLy - SteerRY)),1.4577,1.4577,1.4577
+SteerLenR,Instance,Data,length,sqrt((SFRx + SteerRX) * (SFRx + SteerRX) + (SFRy + SteerRY) * (SFRy + SteerRY)),1.4577,1.4577,1.4577
+Steering_Cylinder_Extension_Right,Instance,Data,length,SteerLenR - 1123.6 mm,0.3341,0.3341,0.3341
+TiltCylL,Instance,Data,length,sqrt((KKx - 925 mm) * (KKx - 925 mm) + (KKz - 1700 mm) * (KKz - 1700 mm)),1.6774,1.6774,1.6774
+TopArm1,Instance,Data,length,2050 mm + 1550 mm * sin(LiftAng) + 790 mm * cos(LiftAng),1.8384,1.8384,1.8384
+TopArm2,Instance,Data,length,2050 mm + 850 mm * sin(LiftAng) + 760 mm * cos(LiftAng),2.2049,2.2049,2.2049
+TopBeacon,Instance,Data,length,1700 mm + Cabin_Height + 130 mm,3.58,3.58,3.58
+TopBkBack,Instance,Data,length,KBz + 250 mm * sin(BkAng) + 530 mm * cos(BkAng),1.0093,1.0093,1.0093
+TopBkFront,Instance,Data,length,KBz + (Bucket_Depth - 250 mm) * sin(BkAng) + BkTopOut * cos(BkAng),1.7606,1.8292,1.8944
+TopBkSt,Instance,Data,length,KBz + (Bucket_Depth - 330 mm) * sin(BkAng) + (BkTopOut + 60 mm) * cos(BkAng),1.743,1.8116,1.8768
+TopCrankE,Instance,Data,length,KEz + 100 mm,1.8288,1.8288,1.8288
+TopCrankK,Instance,Data,length,KKz + 110 mm,2.3913,2.3913,2.3913
+TopCrankR,Instance,Data,length,KRz + 150 mm,2.0206,2.0206,2.0206
+TopEarB,Instance,Data,length,KBz + 240 mm,0.705,0.705,0.705
+TopEarD,Instance,Data,length,KDz + 120 mm,0.9795,0.9795,0.9795
+TopMost1,Instance,Data,length,"if(TopBeacon > 3340 mm, TopBeacon, 3340 mm)",3.58,3.58,3.58
+TopMost10,Instance,Data,length,"if(TopMost9 > TopEarD, TopMost9, TopEarD)",3.58,3.58,3.58
+TopMost11,Instance,Data,length,"if(TopMost10 > TopEarB, TopMost10, TopEarB)",3.58,3.58,3.58
+TopMost2,Instance,Data,length,"if(TopMost1 > TopBkBack, TopMost1, TopBkBack)",3.58,3.58,3.58
+TopMost3,Instance,Data,length,"if(TopMost2 > TopBkFront, TopMost2, TopBkFront)",3.58,3.58,3.58
+TopMost4,Instance,Data,length,"if(TopMost3 > TopBkSt, TopMost3, TopBkSt)",3.58,3.58,3.58
+TopMost5,Instance,Data,length,"if(TopMost4 > TopArm1, TopMost4, TopArm1)",3.58,3.58,3.58
+TopMost6,Instance,Data,length,"if(TopMost5 > TopArm2, TopMost5, TopArm2)",3.58,3.58,3.58
+TopMost7,Instance,Data,length,"if(TopMost6 > TopCrankR, TopMost6, TopCrankR)",3.58,3.58,3.58
+TopMost8,Instance,Data,length,"if(TopMost7 > TopCrankE, TopMost7, TopCrankE)",3.58,3.58,3.58
+TopMost9,Instance,Data,length,"if(TopMost8 > TopCrankK, TopMost8, TopCrankK)",3.58,3.58,3.58
+Width_Over_Tyres,Instance,Data,length,"if(Front_Track_Width > Rear_Track_Width, Front_Track_Width, Rear_Track_Width) + Tyre_Width + 14 mm",2.771,2.771,2.771
+Envelope_Radius_Inner,Instance,Dimensions,length,Envelope_Radius - 300 mm,4.1547,4.1888,4.2229
+JSLx,Instance,Dimensions,length,RigDatum + SFLx,14.1,14.1,14.1
+JSLy,Instance,Dimensions,length,RigDatum + SFLy,14.5,14.5,14.5
+JSRx,Instance,Dimensions,length,RigDatum + SFRx,14.1,14.1,14.1
+JSRy,Instance,Dimensions,length,RigDatum + SFRy,13.5,13.5,13.5
+RigDatum,Instance,Dimensions,length,,14.0,14.0,14.0
+SteerRX,Instance,Dimensions,length,,1.35,1.35,1.35
+SteerRY,Instance,Dimensions,length,,0.65,0.65,0.65
+SteerZH,Instance,Dimensions,length,Articulation_Pivot_Height - 10 mm,0.95,0.95,0.95
+Export Type to IFC As,Type,IFC Parameters,spec.string,,,,
+Type IFC Predefined Type,Type,IFC Parameters,spec.string,,,,
+Assembly Code,Type,Identity Data,spec.string,,,,
+Cost,Type,Identity Data,currency,,,,
+Description,Type,Identity Data,spec.string,,,,
+EZ_AssignedTo,Instance,Identity Data,spec.string,,,,
+EZ_Class,Instance,Identity Data,spec.string,,equipment,equipment,equipment
+EZ_EquipmentType,Instance,Identity Data,spec.string,,wheel_loader,wheel_loader,wheel_loader
+EZ_ID,Instance,Identity Data,spec.string,,,,
+EZ_MakeModel,Instance,Identity Data,spec.string,,"ANSORI HL960 articulated wheel loader, 18.9 t, 3.3 m3 GP bucket (original HL960 variant, not HL960A)","ANSORI HL960 articulated wheel loader, 18.9 t, 3.3 m3 GP bucket (original HL960 variant, not HL960A)","ANSORI HL960 articulated wheel loader, 18.9 t, 3.3 m3 GP bucket (original HL960 variant, not HL960A)"
+EZ_Role,Instance,Identity Data,spec.string,,,,
+EZ_SourceRef,Instance,Identity Data,spec.string,,OEM brochure values for the original HL960 (Tier 3); see the dimensional specification,OEM brochure values for the original HL960 (Tier 3); see the dimensional specification,OEM brochure values for the original HL960 (Tier 3); see the dimensional specification
+Keynote,Type,Identity Data,spec.string,,,,
+Manufacturer,Type,Identity Data,spec.string,,,,
+Model,Type,Identity Data,spec.string,,,,
+Type Comments,Type,Identity Data,spec.string,,,,
+Type Image,Type,Identity Data,image,,,,
+URL,Type,Identity Data,url,,,,
+AmberMaterial,Instance,Materials and Finishes,material,,,,
+ArmMaterial,Instance,Materials and Finishes,material,,,,
+AxleMaterial,Instance,Materials and Finishes,material,,,,
+BodyMaterial,Instance,Materials and Finishes,material,,,,
+BrandMaterial,Instance,Materials and Finishes,material,,,,
+BucketMaterial,Instance,Materials and Finishes,material,,,,
+CabFrameMaterial,Instance,Materials and Finishes,material,,,,
+CapacityMaterial,Instance,Materials and Finishes,material,,,,
+CounterweightMaterial,Instance,Materials and Finishes,material,,,,
+CylinderMaterial,Instance,Materials and Finishes,material,,,,
+EdgeMaterial,Instance,Materials and Finishes,material,,,,
+EngineMaterial,Instance,Materials and Finishes,material,,,,
+ExhaustMaterial,Instance,Materials and Finishes,material,,,,
+FrameMaterial,Instance,Materials and Finishes,material,,,,
+GlassMaterial,Instance,Materials and Finishes,material,,,,
+GrilleMaterial,Instance,Materials and Finishes,material,,,,
+HandleMaterial,Instance,Materials and Finishes,material,,,,
+HandrailMaterial,Instance,Materials and Finishes,material,,,,
+HoseMaterial,Instance,Materials and Finishes,material,,,,
+HubMaterial,Instance,Materials and Finishes,material,,,,
+LightMaterial,Instance,Materials and Finishes,material,,,,
+MirrorMaterial,Instance,Materials and Finishes,material,,,,
+PinMaterial,Instance,Materials and Finishes,material,,,,
+RadiatorMaterial,Instance,Materials and Finishes,material,,,,
+RedMaterial,Instance,Materials and Finishes,material,,,,
+RimMaterial,Instance,Materials and Finishes,material,,,,
+RodMaterial,Instance,Materials and Finishes,material,,,,
+SealMaterial,Instance,Materials and Finishes,material,,,,
+SeatMaterial,Instance,Materials and Finishes,material,,,,
+StepMaterial,Instance,Materials and Finishes,material,,,,
+StudMaterial,Instance,Materials and Finishes,material,,,,
+TrimMaterial,Instance,Materials and Finishes,material,,,,
+TyreMaterial,Instance,Materials and Finishes,material,,,,

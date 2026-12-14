@@ -1,0 +1,2640 @@
+{
+ "nested": {
+  "host_families": [
+   "", 
+   "Level Head - Upgrade", 
+   "Section Head - Min", 
+   "Section Tail - Upgrade", 
+   "WL_ArticulationJoint", 
+   "WL_FrontChassis", 
+   "WL_RearChassis", 
+   "WL_SteeringCylinder"
+  ]
+ }, 
+ "reopen": {
+  "artic_after_reopen": 40.0, 
+  "path": "D:\\BIM TWIN RESEARCH\\PAPER_LLM_EXCLUSION_ZONES_AutCon2027\\04_scenes\\revit\\families\\ANSORI_HL960_Wheel_Loader.rfa", 
+  "hyundai_text_found": [], 
+  "types": [
+   "ANSORI HL960 - 3.3 m3 GP bucket", 
+   "ANSORI HL960 - 3.6 m3 GP bucket", 
+   "ANSORI HL960 - 3.0 m3 GP bucket"
+  ], 
+  "parameter_count": 239, 
+  "missing_parameters": [], 
+  "flex_after_reopen": true, 
+  "families": [
+   "", 
+   "Level Head - Upgrade", 
+   "Section Head - Min", 
+   "Section Tail - Upgrade", 
+   "WL_ArticulationJoint", 
+   "WL_FrontChassis", 
+   "WL_RearChassis", 
+   "WL_SteeringCylinder"
+  ], 
+  "front_dir_after_reopen": [
+   0.76600000000000001, 
+   0.64280000000000004
+  ]
+ }, 
+ "bucket": [
+  {
+   "type": "ANSORI HL960 - 3.0 m3 GP bucket", 
+   "formula_struck_m3": 2.5937999999999999, 
+   "revit_solid_volume_m3": 2.5937999999999999, 
+   "python_struck_m3": 2.5937999999999999, 
+   "ok": true, 
+   "formula_heaped_m3": 3.0019999999999998, 
+   "python_heaped_m3": 3.0019999999999998
+  }, 
+  {
+   "type": "ANSORI HL960 - 3.3 m3 GP bucket", 
+   "formula_struck_m3": 2.8641999999999999, 
+   "revit_solid_volume_m3": 2.8641999999999999, 
+   "python_struck_m3": 2.8641999999999999, 
+   "ok": true, 
+   "formula_heaped_m3": 3.3025000000000002, 
+   "python_heaped_m3": 3.3025000000000002
+  }, 
+  {
+   "type": "ANSORI HL960 - 3.6 m3 GP bucket", 
+   "formula_struck_m3": 3.1354000000000002, 
+   "revit_solid_volume_m3": 3.1354000000000002, 
+   "python_struck_m3": 3.1354000000000002, 
+   "ok": true, 
+   "formula_heaped_m3": 3.6013000000000002, 
+   "python_heaped_m3": 3.6013000000000002
+  }
+ ], 
+ "types": [
+  {
+   "type": "ANSORI HL960 - 3.6 m3 GP bucket", 
+   "Bucket_Depth": 1.4099999999999999, 
+   "Bucket_Height": 1.252, 
+   "edge_xmax": 4.5199999999999996, 
+   "Bucket_Capacity_m3": 3.6013000000000002
+  }, 
+  {
+   "type": "ANSORI HL960 - 3.0 m3 GP bucket", 
+   "Bucket_Depth": 1.3100000000000001, 
+   "Bucket_Height": 1.1630000000000000, 
+   "edge_xmax": 4.4518000000000004, 
+   "Bucket_Capacity_m3": 3.0019999999999998
+  }, 
+  {
+   "type": "ANSORI HL960 - 3.3 m3 GP bucket", 
+   "Bucket_Depth": 1.3600000000000001, 
+   "Bucket_Height": 1.2100000000000000, 
+   "edge_xmax": 4.4859, 
+   "Bucket_Capacity_m3": 3.3025000000000002
+  }
+ ], 
+ "front": [
+  {
+   "lift_stroke": 0.0, 
+   "lift": -35.591999999999999, 
+   "clashes": [], 
+   "max_dir_err_deg": 0.0, 
+   "state": "preset 1 Arms lowered, bucket on the ground", 
+   "joint_failures": [], 
+   "ok": true, 
+   "revit": [], 
+   "bucket": 0.0, 
+   "bodies": 11, 
+   "solids": 320, 
+   "tilt_stroke": 0.2903, 
+   "applied": true, 
+   "max_joint_err_m": 0.0
+  }, 
+  {
+   "lift_stroke": 0.42299999999999999, 
+   "lift": 0.0, 
+   "clashes": [], 
+   "max_dir_err_deg": 0.0, 
+   "state": "preset 2 Arms partly raised", 
+   "joint_failures": [], 
+   "ok": true, 
+   "revit": [], 
+   "bucket": 10.0, 
+   "bodies": 11, 
+   "solids": 320, 
+   "tilt_stroke": 0.29749999999999999, 
+   "applied": true, 
+   "max_joint_err_m": 0.0
+  }, 
+  {
+   "lift_stroke": 0.7651, 
+   "lift": 46.457999999999998, 
+   "clashes": [], 
+   "max_dir_err_deg": 0.0, 
+   "state": "preset 3 Arms fully raised", 
+   "joint_failures": [], 
+   "ok": true, 
+   "revit": [], 
+   "bucket": 40.0, 
+   "bodies": 11, 
+   "solids": 320, 
+   "tilt_stroke": 0.30880000000000002, 
+   "applied": true, 
+   "max_joint_err_m": 0.0
+  }, 
+  {
+   "lift_stroke": 0.020899999999999998, 
+   "lift": -33.991999999999997, 
+   "clashes": [], 
+   "max_dir_err_deg": 0.0, 
+   "state": "preset 4 Bucket carry", 
+   "joint_failures": [], 
+   "ok": true, 
+   "revit": [], 
+   "bucket": 47.0, 
+   "bodies": 11, 
+   "solids": 320, 
+   "tilt_stroke": 0.49430000000000002, 
+   "applied": true, 
+   "max_joint_err_m": 0.0
+  }, 
+  {
+   "lift_stroke": 0.7651, 
+   "lift": 46.457999999999998, 
+   "clashes": [], 
+   "max_dir_err_deg": 0.0, 
+   "state": "preset 5 Bucket dump (max lift)", 
+   "joint_failures": [], 
+   "ok": true, 
+   "revit": [], 
+   "bucket": -25.0, 
+   "bodies": 11, 
+   "solids": 320, 
+   "tilt_stroke": 0.079799999999999996, 
+   "applied": true, 
+   "max_joint_err_m": 0.0
+  }, 
+  {
+   "lift_stroke": 0.0, 
+   "lift": -35.591999999999999, 
+   "clashes": [], 
+   "max_dir_err_deg": 0.0, 
+   "state": "preset 6 Bucket rolled back (at ground)", 
+   "joint_failures": [], 
+   "ok": true, 
+   "revit": [], 
+   "bucket": 42.0, 
+   "bodies": 11, 
+   "solids": 320, 
+   "tilt_stroke": 0.48039999999999999, 
+   "applied": true, 
+   "max_joint_err_m": 0.0
+  }, 
+  {
+   "lift_stroke": 0.7651, 
+   "lift": 46.457999999999998, 
+   "clashes": [], 
+   "max_dir_err_deg": 0.0, 
+   "state": "preset 7 Bucket fully dumped (max lift)", 
+   "joint_failures": [], 
+   "ok": true, 
+   "revit": [], 
+   "bucket": -50.0, 
+   "bodies": 11, 
+   "solids": 320, 
+   "tilt_stroke": 0.054699999999999999, 
+   "applied": true, 
+   "max_joint_err_m": 0.0
+  }, 
+  {
+   "lift_stroke": 0.0, 
+   "lift": -35.591999999999999, 
+   "clashes": [], 
+   "max_dir_err_deg": 0.0, 
+   "state": "lift -35.6 bucket min 0.0", 
+   "joint_failures": [], 
+   "ok": true, 
+   "revit": [], 
+   "bucket": 0.0, 
+   "bodies": 11, 
+   "solids": 320, 
+   "tilt_stroke": 0.2903, 
+   "applied": true, 
+   "max_joint_err_m": 0.0
+  }, 
+  {
+   "lift_stroke": 0.0, 
+   "lift": -35.591999999999999, 
+   "clashes": [], 
+   "max_dir_err_deg": 0.0, 
+   "state": "lift -35.6 bucket max 42.0", 
+   "joint_failures": [], 
+   "ok": true, 
+   "revit": [], 
+   "bucket": 42.0, 
+   "bodies": 11, 
+   "solids": 320, 
+   "tilt_stroke": 0.48039999999999999, 
+   "applied": true, 
+   "max_joint_err_m": 0.0
+  }, 
+  {
+   "lift_stroke": 0.19750000000000001, 
+   "lift": -20.0, 
+   "clashes": [], 
+   "max_dir_err_deg": 0.0, 
+   "state": "lift -20.0 bucket min -30.2", 
+   "joint_failures": [], 
+   "ok": true, 
+   "revit": [], 
+   "bucket": -30.213999999999999, 
+   "bodies": 11, 
+   "solids": 320, 
+   "tilt_stroke": 0.077799999999999994, 
+   "applied": true, 
+   "max_joint_err_m": 0.0
+  }, 
+  {
+   "lift_stroke": 0.19750000000000001, 
+   "lift": -20.0, 
+   "clashes": [], 
+   "max_dir_err_deg": 0.0, 
+   "state": "lift -20.0 bucket max 41.2", 
+   "joint_failures": [], 
+   "ok": true, 
+   "revit": [], 
+   "bucket": 41.167000000000002, 
+   "bodies": 11, 
+   "solids": 320, 
+   "tilt_stroke": 0.52949999999999997, 
+   "applied": true, 
+   "max_joint_err_m": 0.0
+  }, 
+  {
+   "lift_stroke": 0.42299999999999999, 
+   "lift": 0.0, 
+   "clashes": [], 
+   "max_dir_err_deg": 0.0, 
+   "state": "lift 0.0 bucket min -49.1", 
+   "joint_failures": [], 
+   "ok": true, 
+   "revit": [], 
+   "bucket": -49.051000000000002, 
+   "bodies": 11, 
+   "solids": 320, 
+   "tilt_stroke": 0.0053, 
+   "applied": true, 
+   "max_joint_err_m": 0.0
+  }, 
+  {
+   "lift_stroke": 0.42299999999999999, 
+   "lift": 0.0, 
+   "clashes": [], 
+   "max_dir_err_deg": 0.0, 
+   "state": "lift 0.0 bucket max 41.5", 
+   "joint_failures": [], 
+   "ok": true, 
+   "revit": [], 
+   "bucket": 41.5, 
+   "bodies": 11, 
+   "solids": 320, 
+   "tilt_stroke": 0.52210000000000001, 
+   "applied": true, 
+   "max_joint_err_m": 0.0
+  }, 
+  {
+   "lift_stroke": 0.60519999999999996, 
+   "lift": 20.0, 
+   "clashes": [], 
+   "max_dir_err_deg": 0.0, 
+   "state": "lift 20.0 bucket min -50.0", 
+   "joint_failures": [], 
+   "ok": true, 
+   "revit": [], 
+   "bucket": -50.0, 
+   "bodies": 11, 
+   "solids": 320, 
+   "tilt_stroke": 0.024799999999999999, 
+   "applied": true, 
+   "max_joint_err_m": 0.0
+  }, 
+  {
+   "lift_stroke": 0.60519999999999996, 
+   "lift": 20.0, 
+   "clashes": [], 
+   "max_dir_err_deg": 0.0, 
+   "state": "lift 20.0 bucket max 51.5", 
+   "joint_failures": [], 
+   "ok": true, 
+   "revit": [], 
+   "bucket": 51.5, 
+   "bodies": 11, 
+   "solids": 320, 
+   "tilt_stroke": 0.52380000000000004, 
+   "applied": true, 
+   "max_joint_err_m": 0.0
+  }, 
+  {
+   "lift_stroke": 0.7651, 
+   "lift": 46.457999999999998, 
+   "clashes": [], 
+   "max_dir_err_deg": 0.0, 
+   "state": "lift 46.5 bucket min -50.0", 
+   "joint_failures": [], 
+   "ok": true, 
+   "revit": [], 
+   "bucket": -50.0, 
+   "bodies": 11, 
+   "solids": 320, 
+   "tilt_stroke": 0.054699999999999999, 
+   "applied": true, 
+   "max_joint_err_m": 0.0
+  }, 
+  {
+   "lift_stroke": 0.7651, 
+   "lift": 46.457999999999998, 
+   "clashes": [], 
+   "max_dir_err_deg": 0.0, 
+   "state": "lift 46.5 bucket max 60.0", 
+   "joint_failures": [], 
+   "ok": true, 
+   "revit": [], 
+   "bucket": 60.0, 
+   "bodies": 11, 
+   "solids": 320, 
+   "tilt_stroke": 0.43640000000000001, 
+   "applied": true, 
+   "max_joint_err_m": 0.0
+  }, 
+  {
+   "lift_stroke": 0.020899999999999998, 
+   "lift": -33.991999999999997, 
+   "clashes": [], 
+   "max_dir_err_deg": 0.0, 
+   "state": "arm 2.95 carry", 
+   "joint_failures": [], 
+   "ok": true, 
+   "revit": [], 
+   "bucket": 47.0, 
+   "bodies": 11, 
+   "solids": 320, 
+   "tilt_stroke": 0.43149999999999999, 
+   "applied": true, 
+   "max_joint_err_m": 0.0
+  }, 
+  {
+   "lift_stroke": 0.0, 
+   "lift": -35.591999999999999, 
+   "clashes": [], 
+   "max_dir_err_deg": 0.0, 
+   "state": "3.0 m3 GP bucket lift -35.6 bucket 42.0", 
+   "joint_failures": [], 
+   "ok": true, 
+   "revit": [], 
+   "bucket": 42.0, 
+   "bodies": 11, 
+   "solids": 320, 
+   "tilt_stroke": 0.48039999999999999, 
+   "applied": true, 
+   "max_joint_err_m": 0.0
+  }, 
+  {
+   "lift_stroke": 0.0, 
+   "lift": -35.591999999999999, 
+   "clashes": [], 
+   "max_dir_err_deg": 0.0, 
+   "state": "3.0 m3 GP bucket lift -35.6 bucket 0.0", 
+   "joint_failures": [], 
+   "ok": true, 
+   "revit": [], 
+   "bucket": 0.0, 
+   "bodies": 11, 
+   "solids": 320, 
+   "tilt_stroke": 0.2903, 
+   "applied": true, 
+   "max_joint_err_m": 0.0
+  }, 
+  {
+   "lift_stroke": 0.7651, 
+   "lift": 46.457999999999998, 
+   "clashes": [], 
+   "max_dir_err_deg": 0.0, 
+   "state": "3.0 m3 GP bucket lift 46.5 bucket -50.0", 
+   "joint_failures": [], 
+   "ok": true, 
+   "revit": [], 
+   "bucket": -50.0, 
+   "bodies": 11, 
+   "solids": 320, 
+   "tilt_stroke": 0.054699999999999999, 
+   "applied": true, 
+   "max_joint_err_m": 0.0
+  }, 
+  {
+   "lift_stroke": 0.020899999999999998, 
+   "lift": -33.991999999999997, 
+   "clashes": [], 
+   "max_dir_err_deg": 0.0, 
+   "state": "3.0 m3 GP bucket lift -34.0 bucket 47.0", 
+   "joint_failures": [], 
+   "ok": true, 
+   "revit": [], 
+   "bucket": 47.0, 
+   "bodies": 11, 
+   "solids": 320, 
+   "tilt_stroke": 0.49430000000000002, 
+   "applied": true, 
+   "max_joint_err_m": 0.0
+  }, 
+  {
+   "lift_stroke": 0.0, 
+   "lift": -35.591999999999999, 
+   "clashes": [], 
+   "max_dir_err_deg": 0.0, 
+   "state": "3.6 m3 GP bucket lift -35.6 bucket 42.0", 
+   "joint_failures": [], 
+   "ok": true, 
+   "revit": [], 
+   "bucket": 42.0, 
+   "bodies": 11, 
+   "solids": 320, 
+   "tilt_stroke": 0.48039999999999999, 
+   "applied": true, 
+   "max_joint_err_m": 0.0
+  }, 
+  {
+   "lift_stroke": 0.0, 
+   "lift": -35.591999999999999, 
+   "clashes": [], 
+   "max_dir_err_deg": 0.0, 
+   "state": "3.6 m3 GP bucket lift -35.6 bucket 0.0", 
+   "joint_failures": [], 
+   "ok": true, 
+   "revit": [], 
+   "bucket": 0.0, 
+   "bodies": 11, 
+   "solids": 320, 
+   "tilt_stroke": 0.2903, 
+   "applied": true, 
+   "max_joint_err_m": 0.0
+  }, 
+  {
+   "lift_stroke": 0.7651, 
+   "lift": 46.457999999999998, 
+   "clashes": [], 
+   "max_dir_err_deg": 0.0, 
+   "state": "3.6 m3 GP bucket lift 46.5 bucket -50.0", 
+   "joint_failures": [], 
+   "ok": true, 
+   "revit": [], 
+   "bucket": -50.0, 
+   "bodies": 11, 
+   "solids": 320, 
+   "tilt_stroke": 0.054699999999999999, 
+   "applied": true, 
+   "max_joint_err_m": 0.0
+  }, 
+  {
+   "lift_stroke": 0.020899999999999998, 
+   "lift": -33.991999999999997, 
+   "clashes": [], 
+   "max_dir_err_deg": 0.0, 
+   "state": "3.6 m3 GP bucket lift -34.0 bucket 47.0", 
+   "joint_failures": [], 
+   "ok": true, 
+   "revit": [], 
+   "bucket": 47.0, 
+   "bodies": 11, 
+   "solids": 320, 
+   "tilt_stroke": 0.49430000000000002, 
+   "applied": true, 
+   "max_joint_err_m": 0.0
+  }
+ ], 
+ "flex": [
+  {
+   "param": "Front_Track_Width", 
+   "check": "front WL_Tyre_Rubber ymax", 
+   "measured_delta": 0.070000000000000007, 
+   "expected_delta": 0.070000000000000007, 
+   "value": 2.2999999999999998, 
+   "ok": true, 
+   "revit": []
+  }, 
+  {
+   "param": "Rear_Track_Width", 
+   "check": "rear WL_Tyre_Rubber ymax", 
+   "measured_delta": 0.070000000000000007, 
+   "expected_delta": 0.070000000000000007, 
+   "value": 2.2999999999999998, 
+   "ok": true, 
+   "revit": []
+  }, 
+  {
+   "param": "Tyre_Width", 
+   "check": "front WL_Tyre_Rubber ymax", 
+   "measured_delta": 0.026499999999999999, 
+   "expected_delta": 0.026499999999999999, 
+   "value": 0.65000000000000002, 
+   "ok": true, 
+   "revit": []
+  }, 
+  {
+   "param": "Tyre_Width", 
+   "check": "rear WL_Tyre_Rubber ymin", 
+   "measured_delta": -0.026499999999999999, 
+   "expected_delta": -0.026499999999999999, 
+   "value": 0.65000000000000002, 
+   "ok": true, 
+   "revit": []
+  }, 
+  {
+   "param": "Front_Tyre_Diameter", 
+   "check": "front WL_Tyre_Rubber zmax", 
+   "measured_delta": 0.084599999999999995, 
+   "expected_delta": 0.085000000000000006, 
+   "value": 1.7000000000000000, 
+   "ok": true, 
+   "revit": []
+  }, 
+  {
+   "param": "Front_Tyre_Diameter", 
+   "check": "front WL_Tyre_Rubber zmin", 
+   "measured_delta": 0.00040000000000000002, 
+   "expected_delta": 0.0, 
+   "value": 1.7000000000000000, 
+   "ok": true, 
+   "revit": []
+  }, 
+  {
+   "param": "Rear_Tyre_Diameter", 
+   "check": "rear WL_Tyre_Rubber zmax", 
+   "measured_delta": 0.084599999999999995, 
+   "expected_delta": 0.085000000000000006, 
+   "value": 1.7000000000000000, 
+   "ok": true, 
+   "revit": []
+  }, 
+  {
+   "param": "Front_Axle_Position", 
+   "check": "front WL_Tyre_Rubber xcen", 
+   "measured_delta": 0.14999999999999999, 
+   "expected_delta": 0.14999999999999999, 
+   "value": 1.8000000000000000, 
+   "ok": true, 
+   "revit": []
+  }, 
+  {
+   "param": "Rear_Axle_Position", 
+   "check": "rear WL_Tyre_Rubber xcen", 
+   "measured_delta": -0.14999999999999999, 
+   "expected_delta": -0.14999999999999999, 
+   "value": 1.8000000000000000, 
+   "ok": true, 
+   "revit": []
+  }, 
+  {
+   "param": "Ground_Clearance", 
+   "check": "front WL_Axle_Charcoal zmin", 
+   "measured_delta": 0.041399999999999999, 
+   "expected_delta": 0.040000000000000001, 
+   "value": 0.45000000000000001, 
+   "ok": true, 
+   "revit": []
+  }, 
+  {
+   "param": "Ground_Clearance", 
+   "check": "rear WL_Axle_Charcoal zmin", 
+   "measured_delta": 0.041399999999999999, 
+   "expected_delta": 0.040000000000000001, 
+   "value": 0.45000000000000001, 
+   "ok": true, 
+   "revit": []
+  }, 
+  {
+   "param": "Articulation_Pivot_Height", 
+   "check": "joint all zmax", 
+   "measured_delta": 0.040000000000000001, 
+   "expected_delta": 0.040000000000000001, 
+   "value": 1.0, 
+   "ok": true, 
+   "revit": []
+  }, 
+  {
+   "param": "Articulation_Pivot_Height", 
+   "check": "joint all zmin", 
+   "measured_delta": 0.040000000000000001, 
+   "expected_delta": 0.040000000000000001, 
+   "value": 1.0, 
+   "ok": true, 
+   "revit": []
+  }, 
+  {
+   "param": "Cabin_Height", 
+   "check": "rear WL_Glass_Tinted zmax", 
+   "measured_delta": 0.10000000000000001, 
+   "expected_delta": 0.10000000000000001, 
+   "value": 1.8500000000000001, 
+   "ok": true, 
+   "revit": []
+  }, 
+  {
+   "param": "Cabin_Width", 
+   "check": "rear WL_Glass_Tinted ymax", 
+   "measured_delta": 0.050000000000000003, 
+   "expected_delta": 0.050000000000000003, 
+   "value": 1.6000000000000001, 
+   "ok": true, 
+   "revit": []
+  }, 
+  {
+   "param": "Cabin_Length", 
+   "check": "rear WL_Glass_Tinted xmin", 
+   "measured_delta": -0.10000000000000001, 
+   "expected_delta": -0.10000000000000001, 
+   "value": 1.7000000000000000, 
+   "ok": true, 
+   "revit": []
+  }, 
+  {
+   "param": "Cabin_Length", 
+   "check": "rear all xmin", 
+   "measured_delta": -0.10000000000000001, 
+   "expected_delta": -0.10000000000000001, 
+   "value": 1.7000000000000000, 
+   "ok": true, 
+   "revit": []
+  }, 
+  {
+   "param": "Engine_Compartment_Length", 
+   "check": "rear all xmin", 
+   "measured_delta": -0.13, 
+   "expected_delta": -0.13, 
+   "value": 1.3000000000000000, 
+   "ok": true, 
+   "revit": []
+  }, 
+  {
+   "param": "Engine_Compartment_Length", 
+   "check": "rear WL_Radiator_Core xmin", 
+   "measured_delta": -0.13, 
+   "expected_delta": -0.13, 
+   "value": 1.3000000000000000, 
+   "ok": true, 
+   "revit": []
+  }, 
+  {
+   "param": "Rear_Counterweight_Length", 
+   "check": "rear all xmin", 
+   "measured_delta": -0.10000000000000001, 
+   "expected_delta": -0.10000000000000001, 
+   "value": 0.55000000000000004, 
+   "ok": true, 
+   "revit": []
+  }, 
+  {
+   "param": "Bucket_Width", 
+   "check": "front WL_Wear_Steel ymax", 
+   "measured_delta": 0.050000000000000003, 
+   "expected_delta": 0.050000000000000003, 
+   "value": 3.0, 
+   "ok": true, 
+   "revit": []
+  }, 
+  {
+   "param": "Bucket_Depth", 
+   "check": "front WL_Wear_Steel xmax", 
+   "measured_delta": 0.068199999999999997, 
+   "expected_delta": 0.068199999999999997, 
+   "value": 1.4600000000000002, 
+   "ok": true, 
+   "revit": []
+  }, 
+  {
+   "param": "Bucket_Height", 
+   "check": "front WL_Charcoal zmax", 
+   "measured_delta": 0.054600000000000003, 
+   "expected_delta": 0.054600000000000003, 
+   "value": 1.2900000000000000, 
+   "ok": true, 
+   "revit": []
+  }, 
+  {
+   "param": "Loader_Arm_Length", 
+   "check": "front WL_Wear_Steel xmax", 
+   "measured_delta": 0.095299999999999996, 
+   "expected_delta": 0.095299999999999996, 
+   "value": 2.9500000000000002, 
+   "ok": true, 
+   "revit": []
+  }
+ ], 
+ "rear": [
+  {
+   "bodies": 8, 
+   "clashes": [], 
+   "state": "default", 
+   "solids": 315, 
+   "ok": true, 
+   "applied": true, 
+   "revit": []
+  }, 
+  {
+   "bodies": 8, 
+   "clashes": [], 
+   "state": "long cab + engine", 
+   "solids": 315, 
+   "ok": true, 
+   "applied": true, 
+   "revit": []
+  }, 
+  {
+   "bodies": 8, 
+   "clashes": [], 
+   "state": "wide cab, high cab", 
+   "solids": 315, 
+   "ok": true, 
+   "applied": true, 
+   "revit": []
+  }, 
+  {
+   "bodies": 8, 
+   "clashes": [], 
+   "state": "wide track, wide tyres", 
+   "solids": 315, 
+   "ok": true, 
+   "applied": true, 
+   "revit": []
+  }
+ ], 
+ "lod": {
+  "coarse_LOD200": 249, 
+  "fine_LOD350": 675, 
+  "medium_LOD300": 518
+ }, 
+ "materials": {
+  "WL_Mirror": 2, 
+  "WL_Antislip": 6, 
+  "WL_Light_Amber": 5, 
+  "WL_Chrome": 5, 
+  "WL_Ansori_Yellow": 107, 
+  "WL_Radiator_Core": 2, 
+  "WL_Brand_Charcoal": 7, 
+  "WL_Tyre_Rubber": 200, 
+  "WL_Hose_Rubber": 10, 
+  "WL_Charcoal": 79, 
+  "WL_Wear_Steel": 7, 
+  "WL_Axle_Charcoal": 18, 
+  "WL_Exhaust_DarkSteel": 2, 
+  "WL_Cylinder_Steel": 40, 
+  "WL_Pin_Steel": 156, 
+  "WL_Engine_Grey": 2, 
+  "WL_Light_Lens": 6, 
+  "WL_Glass_Tinted": 7, 
+  "WL_Light_Red": 2, 
+  "WL_Rubber_Seal": 9, 
+  "WL_Seat_Fabric": 3
+ }, 
+ "version_file": "D:\\BIM TWIN RESEARCH\\PAPER_LLM_EXCLUSION_ZONES_AutCon2027\\04_scenes\\revit\\families\\ANSORI_HL960_Wheel_Loader_v04.rfa", 
+ "states": [
+  {
+   "lowest_point": -0.0011000000000000001, 
+   "solids": 675, 
+   "bodies": 5, 
+   "state": "default (manual carry)", 
+   "effective_angles": [
+    -33.992400000000004, 
+    47.0, 
+    0.0
+   ], 
+   "measured_height": 3.5800000000000001, 
+   "reported": {
+    "Overall_Length": 8.0207999999999995, 
+    "Lift_Cylinder_Extension": 0.020899999999999998, 
+    "Wheelbase": 3.2999999999999998, 
+    "Steering_Cylinder_Extension": 0.33410000000000001, 
+    "Loader_Arm_Position": 3.2004999999999999, 
+    "Loader_Arm_Height": 0.46500000000000002, 
+    "Steering_Cylinder_Extension_Right": 0.33410000000000001, 
+    "Overall_Width": 2.8999999999999999, 
+    "Overall_Height": 3.5800000000000001, 
+    "Bucket_Position": 1.2600000000000000, 
+    "Tilt_Cylinder_Extension": 0.49430000000000002
+   }, 
+   "reported_errors": {}, 
+   "front_frame_err": 0.0, 
+   "steer_pin_err": 0.0, 
+   "ok": true, 
+   "revit": [], 
+   "measured_length": 8.0178999999999991, 
+   "height_formula_error": 0.0, 
+   "angles_ok": true, 
+   "wheels": {
+    "front": {
+     "zmin": -0.0011000000000000001, 
+     "centroid": [
+      1.6499999999999999, 
+      -0.0, 
+      0.8075
+     ], 
+     "axle_err": 0.0
+    }, 
+    "rear": {
+     "zmin": -0.0011000000000000001, 
+     "centroid": [
+      -1.6499999999999999, 
+      -0.0, 
+      0.8075
+     ], 
+     "axle_err": 0.0
+    }
+   }, 
+   "type": "ANSORI HL960 - 3.3 m3 GP bucket", 
+   "length_formula_error": 0.0028999999999999998, 
+   "clashes": [], 
+   "applied": true, 
+   "strokes_in_range": true, 
+   "wheels_ok": true, 
+   "expected_angles": [
+    -33.992400000000004, 
+    47.0, 
+    0.0
+   ]
+  }, 
+  {
+   "lowest_point": -0.0011000000000000001, 
+   "solids": 675, 
+   "bodies": 5, 
+   "state": "manual lift 10, bucket 20, artic 20", 
+   "effective_angles": [
+    10.0, 
+    20.0, 
+    20.0
+   ], 
+   "measured_height": 3.7121000000000000, 
+   "reported": {
+    "Overall_Length": 8.6827000000000005, 
+    "Lift_Cylinder_Extension": 0.5202, 
+    "Wheelbase": 3.2999999999999998, 
+    "Steering_Cylinder_Extension": 0.15770000000000001, 
+    "Loader_Arm_Position": 3.6419000000000001, 
+    "Loader_Arm_Height": 2.5423, 
+    "Steering_Cylinder_Extension_Right": 0.50549999999999995, 
+    "Overall_Width": 2.8999999999999999, 
+    "Overall_Height": 3.7121000000000000, 
+    "Bucket_Position": 2.6657999999999999, 
+    "Tilt_Cylinder_Extension": 0.33600000000000002
+   }, 
+   "reported_errors": {}, 
+   "front_frame_err": 0.0, 
+   "steer_pin_err": 0.0, 
+   "ok": true, 
+   "revit": [], 
+   "height_formula_error": -0.0, 
+   "angles_ok": true, 
+   "wheels": {
+    "front": {
+     "zmin": -0.0011000000000000001, 
+     "centroid": [
+      1.5505000000000000, 
+      0.56430000000000002, 
+      0.8075
+     ], 
+     "axle_err": 0.0
+    }, 
+    "rear": {
+     "zmin": -0.0011000000000000001, 
+     "centroid": [
+      -1.6499999999999999, 
+      -0.0, 
+      0.8075
+     ], 
+     "axle_err": 0.0
+    }
+   }, 
+   "type": "ANSORI HL960 - 3.3 m3 GP bucket", 
+   "clashes": [], 
+   "applied": true, 
+   "strokes_in_range": true, 
+   "wheels_ok": true, 
+   "expected_angles": [
+    10.0, 
+    20.0, 
+    20.0
+   ]
+  }, 
+  {
+   "lowest_point": -0.0011000000000000001, 
+   "solids": 675, 
+   "bodies": 5, 
+   "state": "clamp lift 60", 
+   "effective_angles": [
+    46.457799999999999, 
+    47.0, 
+    0.0
+   ], 
+   "measured_height": 5.4691999999999998, 
+   "reported": {
+    "Overall_Length": 7.6233000000000004, 
+    "Lift_Cylinder_Extension": 0.7651, 
+    "Wheelbase": 3.2999999999999998, 
+    "Steering_Cylinder_Extension": 0.33410000000000001, 
+    "Loader_Arm_Position": 2.8029999999999999, 
+    "Loader_Arm_Height": 4.1050000000000004, 
+    "Steering_Cylinder_Extension_Right": 0.33410000000000001, 
+    "Overall_Width": 2.8999999999999999, 
+    "Overall_Height": 5.4691999999999998, 
+    "Bucket_Position": 4.9000000000000004, 
+    "Tilt_Cylinder_Extension": 0.35010000000000002
+   }, 
+   "reported_errors": {}, 
+   "front_frame_err": 0.0, 
+   "steer_pin_err": 0.0, 
+   "ok": true, 
+   "revit": [], 
+   "measured_length": 7.6203000000000003, 
+   "height_formula_error": -0.0, 
+   "angles_ok": true, 
+   "wheels": {
+    "front": {
+     "zmin": -0.0011000000000000001, 
+     "centroid": [
+      1.6499999999999999, 
+      -0.0, 
+      0.8075
+     ], 
+     "axle_err": 0.0
+    }, 
+    "rear": {
+     "zmin": -0.0011000000000000001, 
+     "centroid": [
+      -1.6499999999999999, 
+      -0.0, 
+      0.8075
+     ], 
+     "axle_err": 0.0
+    }
+   }, 
+   "type": "ANSORI HL960 - 3.3 m3 GP bucket", 
+   "length_formula_error": 0.0030000000000000001, 
+   "clashes": [], 
+   "applied": true, 
+   "strokes_in_range": true, 
+   "wheels_ok": true, 
+   "expected_angles": [
+    46.457799999999999, 
+    47.0, 
+    0.0
+   ]
+  }, 
+  {
+   "lowest_point": -0.0011000000000000001, 
+   "solids": 675, 
+   "bodies": 5, 
+   "state": "clamp bucket -70 at lift 0", 
+   "effective_angles": [
+    0.0, 
+    -49.050699999999999, 
+    0.0
+   ], 
+   "measured_height": 3.5800000000000001, 
+   "reported": {
+    "Overall_Length": 8.5563000000000002, 
+    "Lift_Cylinder_Extension": 0.42299999999999999, 
+    "Wheelbase": 3.2999999999999998, 
+    "Steering_Cylinder_Extension": 0.33410000000000001, 
+    "Loader_Arm_Position": 3.6850000000000001, 
+    "Loader_Arm_Height": 2.0499999999999998, 
+    "Steering_Cylinder_Extension_Right": 0.33410000000000001, 
+    "Overall_Width": 2.8999999999999999, 
+    "Overall_Height": 3.5800000000000001, 
+    "Bucket_Position": 0.68510000000000004, 
+    "Tilt_Cylinder_Extension": 0.0053
+   }, 
+   "reported_errors": {}, 
+   "front_frame_err": 0.0, 
+   "steer_pin_err": 0.0, 
+   "ok": true, 
+   "revit": [], 
+   "measured_length": 8.5563000000000002, 
+   "height_formula_error": 0.0, 
+   "angles_ok": true, 
+   "wheels": {
+    "front": {
+     "zmin": -0.0011000000000000001, 
+     "centroid": [
+      1.6499999999999999, 
+      -0.0, 
+      0.8075
+     ], 
+     "axle_err": 0.0
+    }, 
+    "rear": {
+     "zmin": -0.0011000000000000001, 
+     "centroid": [
+      -1.6499999999999999, 
+      -0.0, 
+      0.8075
+     ], 
+     "axle_err": 0.0
+    }
+   }, 
+   "type": "ANSORI HL960 - 3.3 m3 GP bucket", 
+   "length_formula_error": 0.0, 
+   "clashes": [], 
+   "applied": true, 
+   "strokes_in_range": true, 
+   "wheels_ok": true, 
+   "expected_angles": [
+    0.0, 
+    -49.050699999999999, 
+    0.0
+   ]
+  }, 
+  {
+   "lowest_point": -0.0011000000000000001, 
+   "solids": 675, 
+   "bodies": 5, 
+   "state": "clamp bucket 70 at lift 0", 
+   "effective_angles": [
+    0.0, 
+    41.5, 
+    0.0
+   ], 
+   "measured_height": 3.5800000000000001, 
+   "reported": {
+    "Overall_Length": 8.5754999999999999, 
+    "Lift_Cylinder_Extension": 0.42299999999999999, 
+    "Wheelbase": 3.2999999999999998, 
+    "Steering_Cylinder_Extension": 0.33410000000000001, 
+    "Loader_Arm_Position": 3.6850000000000001, 
+    "Loader_Arm_Height": 2.0499999999999998, 
+    "Steering_Cylinder_Extension_Right": 0.33410000000000001, 
+    "Overall_Width": 2.8999999999999999, 
+    "Overall_Height": 3.5800000000000001, 
+    "Bucket_Position": 2.7178000000000000, 
+    "Tilt_Cylinder_Extension": 0.52210000000000001
+   }, 
+   "reported_errors": {}, 
+   "front_frame_err": 0.0, 
+   "steer_pin_err": 0.0, 
+   "ok": true, 
+   "revit": [], 
+   "measured_length": 8.5729000000000006, 
+   "height_formula_error": 0.0, 
+   "angles_ok": true, 
+   "wheels": {
+    "front": {
+     "zmin": -0.0011000000000000001, 
+     "centroid": [
+      1.6499999999999999, 
+      -0.0, 
+      0.8075
+     ], 
+     "axle_err": 0.0
+    }, 
+    "rear": {
+     "zmin": -0.0011000000000000001, 
+     "centroid": [
+      -1.6499999999999999, 
+      -0.0, 
+      0.8075
+     ], 
+     "axle_err": 0.0
+    }
+   }, 
+   "type": "ANSORI HL960 - 3.3 m3 GP bucket", 
+   "length_formula_error": 0.0025999999999999999, 
+   "clashes": [], 
+   "applied": true, 
+   "strokes_in_range": true, 
+   "wheels_ok": true, 
+   "expected_angles": [
+    0.0, 
+    41.5, 
+    0.0
+   ]
+  }, 
+  {
+   "lowest_point": -0.0011000000000000001, 
+   "solids": 675, 
+   "bodies": 5, 
+   "state": "ground limit: lowered, bucket -30", 
+   "effective_angles": [
+    -35.592100000000002, 
+    0.0, 
+    0.0
+   ], 
+   "measured_height": 3.5800000000000001, 
+   "reported": {
+    "Overall_Length": 8.1473999999999993, 
+    "Lift_Cylinder_Extension": 0.0, 
+    "Wheelbase": 3.2999999999999998, 
+    "Steering_Cylinder_Extension": 0.33410000000000001, 
+    "Loader_Arm_Position": 3.1554000000000002, 
+    "Loader_Arm_Height": 0.40000000000000002, 
+    "Steering_Cylinder_Extension_Right": 0.33410000000000001, 
+    "Overall_Width": 2.8999999999999999, 
+    "Overall_Height": 3.5800000000000001, 
+    "Bucket_Position": 0.0, 
+    "Tilt_Cylinder_Extension": 0.2903
+   }, 
+   "reported_errors": {}, 
+   "front_frame_err": 0.0, 
+   "steer_pin_err": 0.0, 
+   "ok": true, 
+   "revit": [], 
+   "measured_length": 8.1473999999999993, 
+   "height_formula_error": 0.0, 
+   "angles_ok": true, 
+   "wheels": {
+    "front": {
+     "zmin": -0.0011000000000000001, 
+     "centroid": [
+      1.6499999999999999, 
+      -0.0, 
+      0.8075
+     ], 
+     "axle_err": 0.0
+    }, 
+    "rear": {
+     "zmin": -0.0011000000000000001, 
+     "centroid": [
+      -1.6499999999999999, 
+      -0.0, 
+      0.8075
+     ], 
+     "axle_err": 0.0
+    }
+   }, 
+   "type": "ANSORI HL960 - 3.3 m3 GP bucket", 
+   "length_formula_error": 0.0, 
+   "clashes": [], 
+   "applied": true, 
+   "strokes_in_range": true, 
+   "wheels_ok": true, 
+   "expected_angles": [
+    -35.592100000000002, 
+    0.0, 
+    0.0
+   ]
+  }, 
+  {
+   "lowest_point": -0.0011000000000000001, 
+   "solids": 675, 
+   "bodies": 5, 
+   "state": "clamp artic 55", 
+   "effective_angles": [
+    -33.992400000000004, 
+    47.0, 
+    40.0
+   ], 
+   "measured_height": 3.5800000000000001, 
+   "reported": {
+    "Overall_Length": 8.0207999999999995, 
+    "Lift_Cylinder_Extension": 0.020899999999999998, 
+    "Wheelbase": 3.2999999999999998, 
+    "Steering_Cylinder_Extension": 0.0, 
+    "Loader_Arm_Position": 3.2004999999999999, 
+    "Loader_Arm_Height": 0.46500000000000002, 
+    "Steering_Cylinder_Extension_Right": 0.65549999999999997, 
+    "Overall_Width": 2.8999999999999999, 
+    "Overall_Height": 3.5800000000000001, 
+    "Bucket_Position": 1.2600000000000000, 
+    "Tilt_Cylinder_Extension": 0.49430000000000002
+   }, 
+   "reported_errors": {}, 
+   "front_frame_err": 0.0, 
+   "steer_pin_err": 0.0, 
+   "ok": true, 
+   "revit": [], 
+   "height_formula_error": 0.0, 
+   "angles_ok": true, 
+   "wheels": {
+    "front": {
+     "zmin": -0.0011000000000000001, 
+     "centroid": [
+      1.2640000000000000, 
+      1.0606000000000000, 
+      0.8075
+     ], 
+     "axle_err": 0.0
+    }, 
+    "rear": {
+     "zmin": -0.0011000000000000001, 
+     "centroid": [
+      -1.6499999999999999, 
+      -0.0, 
+      0.8075
+     ], 
+     "axle_err": 0.0
+    }
+   }, 
+   "type": "ANSORI HL960 - 3.3 m3 GP bucket", 
+   "clashes": [], 
+   "applied": true, 
+   "strokes_in_range": true, 
+   "wheels_ok": true, 
+   "expected_angles": [
+    -33.992400000000004, 
+    47.0, 
+    40.0
+   ]
+  }, 
+  {
+   "lowest_point": -0.0011000000000000001, 
+   "solids": 675, 
+   "bodies": 5, 
+   "state": "clamp artic -55", 
+   "effective_angles": [
+    -33.992400000000004, 
+    47.0, 
+    -40.0
+   ], 
+   "measured_height": 3.5800000000000001, 
+   "reported": {
+    "Overall_Length": 8.0207999999999995, 
+    "Lift_Cylinder_Extension": 0.020899999999999998, 
+    "Wheelbase": 3.2999999999999998, 
+    "Steering_Cylinder_Extension": 0.65549999999999997, 
+    "Loader_Arm_Position": 3.2004999999999999, 
+    "Loader_Arm_Height": 0.46500000000000002, 
+    "Steering_Cylinder_Extension_Right": 0.0, 
+    "Overall_Width": 2.8999999999999999, 
+    "Overall_Height": 3.5800000000000001, 
+    "Bucket_Position": 1.2600000000000000, 
+    "Tilt_Cylinder_Extension": 0.49430000000000002
+   }, 
+   "reported_errors": {}, 
+   "front_frame_err": 0.0, 
+   "steer_pin_err": 0.0, 
+   "ok": true, 
+   "revit": [], 
+   "height_formula_error": 0.0, 
+   "angles_ok": true, 
+   "wheels": {
+    "front": {
+     "zmin": -0.0011000000000000001, 
+     "centroid": [
+      1.2640000000000000, 
+      -1.0606000000000000, 
+      0.8075
+     ], 
+     "axle_err": 0.0
+    }, 
+    "rear": {
+     "zmin": -0.0011000000000000001, 
+     "centroid": [
+      -1.6499999999999999, 
+      -0.0, 
+      0.8075
+     ], 
+     "axle_err": 0.0
+    }
+   }, 
+   "type": "ANSORI HL960 - 3.3 m3 GP bucket", 
+   "clashes": [], 
+   "applied": true, 
+   "strokes_in_range": true, 
+   "wheels_ok": true, 
+   "expected_angles": [
+    -33.992400000000004, 
+    47.0, 
+    -40.0
+   ]
+  }, 
+  {
+   "lowest_point": -0.0011000000000000001, 
+   "solids": 675, 
+   "bodies": 5, 
+   "state": "Loader_Arm_Length 2.95, lowered", 
+   "effective_angles": [
+    -34.008899999999997, 
+    0.0, 
+    0.0
+   ], 
+   "measured_height": 3.5800000000000001, 
+   "reported": {
+    "Overall_Length": 8.2873999999999999, 
+    "Lift_Cylinder_Extension": 0.0207, 
+    "Wheelbase": 3.2999999999999998, 
+    "Steering_Cylinder_Extension": 0.33410000000000001, 
+    "Loader_Arm_Position": 3.2953999999999999, 
+    "Loader_Arm_Height": 0.40000000000000002, 
+    "Steering_Cylinder_Extension_Right": 0.33410000000000001, 
+    "Overall_Width": 2.8999999999999999, 
+    "Overall_Height": 3.5800000000000001, 
+    "Bucket_Position": 0.0, 
+    "Tilt_Cylinder_Extension": 0.21590000000000001
+   }, 
+   "reported_errors": {}, 
+   "front_frame_err": 0.0, 
+   "steer_pin_err": 0.0, 
+   "ok": true, 
+   "revit": [], 
+   "measured_length": 8.2873999999999999, 
+   "height_formula_error": 0.0, 
+   "angles_ok": true, 
+   "wheels": {
+    "front": {
+     "zmin": -0.0011000000000000001, 
+     "centroid": [
+      1.6499999999999999, 
+      -0.0, 
+      0.8075
+     ], 
+     "axle_err": 0.0
+    }, 
+    "rear": {
+     "zmin": -0.0011000000000000001, 
+     "centroid": [
+      -1.6499999999999999, 
+      -0.0, 
+      0.8075
+     ], 
+     "axle_err": 0.0
+    }
+   }, 
+   "type": "ANSORI HL960 - 3.3 m3 GP bucket", 
+   "length_formula_error": -0.0, 
+   "clashes": [], 
+   "applied": true, 
+   "strokes_in_range": true, 
+   "wheels_ok": true, 
+   "expected_angles": [
+    -34.008899999999997, 
+    0.0, 
+    0.0
+   ]
+  }, 
+  {
+   "lowest_point": -0.0011000000000000001, 
+   "solids": 675, 
+   "bodies": 5, 
+   "state": "articulated left + fully raised", 
+   "effective_angles": [
+    46.457799999999999, 
+    60.0, 
+    40.0
+   ], 
+   "measured_height": 5.4713000000000003, 
+   "reported": {
+    "Overall_Length": 7.4114000000000004, 
+    "Lift_Cylinder_Extension": 0.7651, 
+    "Wheelbase": 3.2999999999999998, 
+    "Steering_Cylinder_Extension": 0.0, 
+    "Loader_Arm_Position": 2.8029999999999999, 
+    "Loader_Arm_Height": 4.1050000000000004, 
+    "Steering_Cylinder_Extension_Right": 0.65549999999999997, 
+    "Overall_Width": 2.8999999999999999, 
+    "Overall_Height": 5.4713000000000003, 
+    "Bucket_Position": 5.1694000000000004, 
+    "Tilt_Cylinder_Extension": 0.43640000000000001
+   }, 
+   "reported_errors": {}, 
+   "front_frame_err": 0.0, 
+   "steer_pin_err": 0.0, 
+   "ok": true, 
+   "revit": [], 
+   "height_formula_error": 0.0, 
+   "angles_ok": true, 
+   "wheels": {
+    "front": {
+     "zmin": -0.0011000000000000001, 
+     "centroid": [
+      1.2640000000000000, 
+      1.0606000000000000, 
+      0.8075
+     ], 
+     "axle_err": 0.0
+    }, 
+    "rear": {
+     "zmin": -0.0011000000000000001, 
+     "centroid": [
+      -1.6499999999999999, 
+      -0.0, 
+      0.8075
+     ], 
+     "axle_err": 0.0
+    }
+   }, 
+   "type": "ANSORI HL960 - 3.3 m3 GP bucket", 
+   "clashes": [], 
+   "applied": true, 
+   "strokes_in_range": true, 
+   "wheels_ok": true, 
+   "expected_angles": [
+    46.457799999999999, 
+    60.0, 
+    40.0
+   ]
+  }, 
+  {
+   "lowest_point": -0.0011000000000000001, 
+   "solids": 675, 
+   "bodies": 5, 
+   "state": "articulated right + lowered dump", 
+   "effective_angles": [
+    -35.592100000000002, 
+    0.0, 
+    -40.0
+   ], 
+   "measured_height": 3.5800000000000001, 
+   "reported": {
+    "Overall_Length": 8.1473999999999993, 
+    "Lift_Cylinder_Extension": 0.0, 
+    "Wheelbase": 3.2999999999999998, 
+    "Steering_Cylinder_Extension": 0.65549999999999997, 
+    "Loader_Arm_Position": 3.1554000000000002, 
+    "Loader_Arm_Height": 0.40000000000000002, 
+    "Steering_Cylinder_Extension_Right": 0.0, 
+    "Overall_Width": 2.8999999999999999, 
+    "Overall_Height": 3.5800000000000001, 
+    "Bucket_Position": 0.0, 
+    "Tilt_Cylinder_Extension": 0.2903
+   }, 
+   "reported_errors": {}, 
+   "front_frame_err": 0.0, 
+   "steer_pin_err": 0.0, 
+   "ok": true, 
+   "revit": [], 
+   "height_formula_error": 0.0, 
+   "angles_ok": true, 
+   "wheels": {
+    "front": {
+     "zmin": -0.0011000000000000001, 
+     "centroid": [
+      1.2640000000000000, 
+      -1.0606000000000000, 
+      0.8075
+     ], 
+     "axle_err": 0.0
+    }, 
+    "rear": {
+     "zmin": -0.0011000000000000001, 
+     "centroid": [
+      -1.6499999999999999, 
+      -0.0, 
+      0.8075
+     ], 
+     "axle_err": 0.0
+    }
+   }, 
+   "type": "ANSORI HL960 - 3.3 m3 GP bucket", 
+   "clashes": [], 
+   "applied": true, 
+   "strokes_in_range": true, 
+   "wheels_ok": true, 
+   "expected_angles": [
+    -35.592100000000002, 
+    0.0, 
+    -40.0
+   ]
+  }, 
+  {
+   "lowest_point": -0.0011000000000000001, 
+   "solids": 675, 
+   "bodies": 5, 
+   "state": "preset 1 Arms lowered, bucket on the ground", 
+   "effective_angles": [
+    -35.592100000000002, 
+    0.0, 
+    0.0
+   ], 
+   "measured_height": 3.5800000000000001, 
+   "reported": {
+    "Overall_Length": 8.1473999999999993, 
+    "Lift_Cylinder_Extension": 0.0, 
+    "Wheelbase": 3.2999999999999998, 
+    "Steering_Cylinder_Extension": 0.33410000000000001, 
+    "Loader_Arm_Position": 3.1554000000000002, 
+    "Loader_Arm_Height": 0.40000000000000002, 
+    "Steering_Cylinder_Extension_Right": 0.33410000000000001, 
+    "Overall_Width": 2.8999999999999999, 
+    "Overall_Height": 3.5800000000000001, 
+    "Bucket_Position": -0.0, 
+    "Tilt_Cylinder_Extension": 0.2903
+   }, 
+   "reported_errors": {}, 
+   "front_frame_err": 0.0, 
+   "steer_pin_err": 0.0, 
+   "ok": true, 
+   "revit": [], 
+   "measured_length": 8.1473999999999993, 
+   "height_formula_error": 0.0, 
+   "angles_ok": true, 
+   "wheels": {
+    "front": {
+     "zmin": -0.0011000000000000001, 
+     "centroid": [
+      1.6499999999999999, 
+      -0.0, 
+      0.8075
+     ], 
+     "axle_err": 0.0
+    }, 
+    "rear": {
+     "zmin": -0.0011000000000000001, 
+     "centroid": [
+      -1.6499999999999999, 
+      -0.0, 
+      0.8075
+     ], 
+     "axle_err": 0.0
+    }
+   }, 
+   "type": "ANSORI HL960 - 3.3 m3 GP bucket", 
+   "length_formula_error": 0.0, 
+   "clashes": [], 
+   "applied": true, 
+   "strokes_in_range": true, 
+   "wheels_ok": true, 
+   "expected_angles": [
+    -35.592100000000002, 
+    0.0, 
+    0.0
+   ]
+  }, 
+  {
+   "lowest_point": -0.0011000000000000001, 
+   "solids": 675, 
+   "bodies": 5, 
+   "state": "preset 2 Arms partly raised", 
+   "effective_angles": [
+    0.0, 
+    10.0, 
+    0.0
+   ], 
+   "measured_height": 3.5800000000000001, 
+   "reported": {
+    "Overall_Length": 8.7242999999999995, 
+    "Lift_Cylinder_Extension": 0.42299999999999999, 
+    "Wheelbase": 3.2999999999999998, 
+    "Steering_Cylinder_Extension": 0.33410000000000001, 
+    "Loader_Arm_Position": 3.6850000000000001, 
+    "Loader_Arm_Height": 2.0499999999999998, 
+    "Steering_Cylinder_Extension_Right": 0.33410000000000001, 
+    "Overall_Width": 2.8999999999999999, 
+    "Overall_Height": 3.5800000000000001, 
+    "Bucket_Position": 1.9096000000000000, 
+    "Tilt_Cylinder_Extension": 0.29749999999999999
+   }, 
+   "reported_errors": {}, 
+   "front_frame_err": 0.0, 
+   "steer_pin_err": 0.0, 
+   "ok": true, 
+   "revit": [], 
+   "measured_length": 8.7235999999999994, 
+   "height_formula_error": 0.0, 
+   "angles_ok": true, 
+   "wheels": {
+    "front": {
+     "zmin": -0.0011000000000000001, 
+     "centroid": [
+      1.6499999999999999, 
+      -0.0, 
+      0.8075
+     ], 
+     "axle_err": 0.0
+    }, 
+    "rear": {
+     "zmin": -0.0011000000000000001, 
+     "centroid": [
+      -1.6499999999999999, 
+      -0.0, 
+      0.8075
+     ], 
+     "axle_err": 0.0
+    }
+   }, 
+   "type": "ANSORI HL960 - 3.3 m3 GP bucket", 
+   "length_formula_error": 0.00069999999999999999, 
+   "clashes": [], 
+   "applied": true, 
+   "strokes_in_range": true, 
+   "wheels_ok": true, 
+   "expected_angles": [
+    0.0, 
+    10.0, 
+    0.0
+   ]
+  }, 
+  {
+   "lowest_point": -0.0011000000000000001, 
+   "solids": 675, 
+   "bodies": 5, 
+   "state": "preset 3 Arms fully raised", 
+   "effective_angles": [
+    46.457799999999999, 
+    40.0, 
+    0.0
+   ], 
+   "measured_height": 5.4390000000000001, 
+   "reported": {
+    "Overall_Length": 7.7104999999999997, 
+    "Lift_Cylinder_Extension": 0.7651, 
+    "Wheelbase": 3.2999999999999998, 
+    "Steering_Cylinder_Extension": 0.33410000000000001, 
+    "Loader_Arm_Position": 2.8029999999999999, 
+    "Loader_Arm_Height": 4.1050000000000004, 
+    "Steering_Cylinder_Extension_Right": 0.33410000000000001, 
+    "Overall_Width": 2.8999999999999999, 
+    "Overall_Height": 5.4390000000000001, 
+    "Bucket_Position": 4.7370999999999999, 
+    "Tilt_Cylinder_Extension": 0.30880000000000002
+   }, 
+   "reported_errors": {}, 
+   "front_frame_err": 0.0, 
+   "steer_pin_err": 0.0, 
+   "ok": true, 
+   "revit": [], 
+   "measured_length": 7.7080000000000002, 
+   "height_formula_error": 0.0, 
+   "angles_ok": true, 
+   "wheels": {
+    "front": {
+     "zmin": -0.0011000000000000001, 
+     "centroid": [
+      1.6499999999999999, 
+      -0.0, 
+      0.8075
+     ], 
+     "axle_err": 0.0
+    }, 
+    "rear": {
+     "zmin": -0.0011000000000000001, 
+     "centroid": [
+      -1.6499999999999999, 
+      -0.0, 
+      0.8075
+     ], 
+     "axle_err": 0.0
+    }
+   }, 
+   "type": "ANSORI HL960 - 3.3 m3 GP bucket", 
+   "length_formula_error": 0.0025000000000000001, 
+   "clashes": [], 
+   "applied": true, 
+   "strokes_in_range": true, 
+   "wheels_ok": true, 
+   "expected_angles": [
+    46.457799999999999, 
+    40.0, 
+    0.0
+   ]
+  }, 
+  {
+   "lowest_point": -0.0011000000000000001, 
+   "solids": 675, 
+   "bodies": 5, 
+   "state": "preset 4 Bucket carry", 
+   "effective_angles": [
+    -33.992400000000004, 
+    47.0, 
+    0.0
+   ], 
+   "measured_height": 3.5800000000000001, 
+   "reported": {
+    "Overall_Length": 8.0207999999999995, 
+    "Lift_Cylinder_Extension": 0.020899999999999998, 
+    "Wheelbase": 3.2999999999999998, 
+    "Steering_Cylinder_Extension": 0.33410000000000001, 
+    "Loader_Arm_Position": 3.2004999999999999, 
+    "Loader_Arm_Height": 0.46500000000000002, 
+    "Steering_Cylinder_Extension_Right": 0.33410000000000001, 
+    "Overall_Width": 2.8999999999999999, 
+    "Overall_Height": 3.5800000000000001, 
+    "Bucket_Position": 1.2600000000000000, 
+    "Tilt_Cylinder_Extension": 0.49430000000000002
+   }, 
+   "reported_errors": {}, 
+   "front_frame_err": 0.0, 
+   "steer_pin_err": 0.0, 
+   "ok": true, 
+   "revit": [], 
+   "measured_length": 8.0178999999999991, 
+   "height_formula_error": 0.0, 
+   "angles_ok": true, 
+   "wheels": {
+    "front": {
+     "zmin": -0.0011000000000000001, 
+     "centroid": [
+      1.6499999999999999, 
+      -0.0, 
+      0.8075
+     ], 
+     "axle_err": 0.0
+    }, 
+    "rear": {
+     "zmin": -0.0011000000000000001, 
+     "centroid": [
+      -1.6499999999999999, 
+      -0.0, 
+      0.8075
+     ], 
+     "axle_err": 0.0
+    }
+   }, 
+   "type": "ANSORI HL960 - 3.3 m3 GP bucket", 
+   "length_formula_error": 0.0028999999999999998, 
+   "clashes": [], 
+   "applied": true, 
+   "strokes_in_range": true, 
+   "wheels_ok": true, 
+   "expected_angles": [
+    -33.992400000000004, 
+    47.0, 
+    0.0
+   ]
+  }, 
+  {
+   "lowest_point": -0.0011000000000000001, 
+   "solids": 675, 
+   "bodies": 5, 
+   "state": "preset 5 Bucket dump (max lift)", 
+   "effective_angles": [
+    46.457799999999999, 
+    -25.0, 
+    0.0
+   ], 
+   "measured_height": 4.7484999999999999, 
+   "reported": {
+    "Overall_Length": 7.6833000000000000, 
+    "Lift_Cylinder_Extension": 0.7651, 
+    "Wheelbase": 3.2999999999999998, 
+    "Steering_Cylinder_Extension": 0.33410000000000001, 
+    "Loader_Arm_Position": 2.8029999999999999, 
+    "Loader_Arm_Height": 4.1050000000000004, 
+    "Steering_Cylinder_Extension_Right": 0.33410000000000001, 
+    "Overall_Width": 2.8999999999999999, 
+    "Overall_Height": 4.7492999999999999, 
+    "Bucket_Position": 3.1255000000000002, 
+    "Tilt_Cylinder_Extension": 0.079799999999999996
+   }, 
+   "reported_errors": {}, 
+   "front_frame_err": 0.0, 
+   "steer_pin_err": 0.0, 
+   "ok": true, 
+   "revit": [], 
+   "measured_length": 7.6833000000000000, 
+   "height_formula_error": 0.00080000000000000004, 
+   "angles_ok": true, 
+   "wheels": {
+    "front": {
+     "zmin": -0.0011000000000000001, 
+     "centroid": [
+      1.6499999999999999, 
+      -0.0, 
+      0.8075
+     ], 
+     "axle_err": 0.0
+    }, 
+    "rear": {
+     "zmin": -0.0011000000000000001, 
+     "centroid": [
+      -1.6499999999999999, 
+      -0.0, 
+      0.8075
+     ], 
+     "axle_err": 0.0
+    }
+   }, 
+   "type": "ANSORI HL960 - 3.3 m3 GP bucket", 
+   "length_formula_error": -0.0, 
+   "clashes": [], 
+   "applied": true, 
+   "strokes_in_range": true, 
+   "wheels_ok": true, 
+   "expected_angles": [
+    46.457799999999999, 
+    -25.0, 
+    0.0
+   ]
+  }, 
+  {
+   "lowest_point": -0.0011000000000000001, 
+   "solids": 675, 
+   "bodies": 5, 
+   "state": "preset 6 Bucket rolled back (at ground)", 
+   "effective_angles": [
+    -35.592100000000002, 
+    42.0, 
+    0.0
+   ], 
+   "measured_height": 3.5800000000000001, 
+   "reported": {
+    "Overall_Length": 8.0399999999999991, 
+    "Lift_Cylinder_Extension": 0.0, 
+    "Wheelbase": 3.2999999999999998, 
+    "Steering_Cylinder_Extension": 0.33410000000000001, 
+    "Loader_Arm_Position": 3.1554000000000002, 
+    "Loader_Arm_Height": 0.40000000000000002, 
+    "Steering_Cylinder_Extension_Right": 0.33410000000000001, 
+    "Overall_Width": 2.8999999999999999, 
+    "Overall_Height": 3.5800000000000001, 
+    "Bucket_Position": 1.0797000000000001, 
+    "Tilt_Cylinder_Extension": 0.48039999999999999
+   }, 
+   "reported_errors": {}, 
+   "front_frame_err": 0.0, 
+   "steer_pin_err": 0.0, 
+   "ok": true, 
+   "revit": [], 
+   "measured_length": 8.0373000000000001, 
+   "height_formula_error": 0.0, 
+   "angles_ok": true, 
+   "wheels": {
+    "front": {
+     "zmin": -0.0011000000000000001, 
+     "centroid": [
+      1.6499999999999999, 
+      -0.0, 
+      0.8075
+     ], 
+     "axle_err": 0.0
+    }, 
+    "rear": {
+     "zmin": -0.0011000000000000001, 
+     "centroid": [
+      -1.6499999999999999, 
+      -0.0, 
+      0.8075
+     ], 
+     "axle_err": 0.0
+    }
+   }, 
+   "type": "ANSORI HL960 - 3.3 m3 GP bucket", 
+   "length_formula_error": 0.0027000000000000001, 
+   "clashes": [], 
+   "applied": true, 
+   "strokes_in_range": true, 
+   "wheels_ok": true, 
+   "expected_angles": [
+    -35.592100000000002, 
+    42.0, 
+    0.0
+   ]
+  }, 
+  {
+   "lowest_point": -0.0011000000000000001, 
+   "solids": 675, 
+   "bodies": 5, 
+   "state": "preset 7 Bucket fully dumped (max lift)", 
+   "effective_angles": [
+    46.457799999999999, 
+    -50.0, 
+    0.0
+   ], 
+   "measured_height": 4.5968999999999998, 
+   "reported": {
+    "Overall_Length": 7.6689999999999996, 
+    "Lift_Cylinder_Extension": 0.7651, 
+    "Wheelbase": 3.2999999999999998, 
+    "Steering_Cylinder_Extension": 0.33410000000000001, 
+    "Loader_Arm_Position": 2.8029999999999999, 
+    "Loader_Arm_Height": 4.1050000000000004, 
+    "Steering_Cylinder_Extension_Right": 0.33410000000000001, 
+    "Overall_Width": 2.8999999999999999, 
+    "Overall_Height": 4.5968999999999998, 
+    "Bucket_Position": 2.7294999999999998, 
+    "Tilt_Cylinder_Extension": 0.054699999999999999
+   }, 
+   "reported_errors": {}, 
+   "front_frame_err": 0.0, 
+   "steer_pin_err": 0.0, 
+   "ok": true, 
+   "revit": [], 
+   "measured_length": 7.6689999999999996, 
+   "height_formula_error": 0.0, 
+   "angles_ok": true, 
+   "wheels": {
+    "front": {
+     "zmin": -0.0011000000000000001, 
+     "centroid": [
+      1.6499999999999999, 
+      -0.0, 
+      0.8075
+     ], 
+     "axle_err": 0.0
+    }, 
+    "rear": {
+     "zmin": -0.0011000000000000001, 
+     "centroid": [
+      -1.6499999999999999, 
+      -0.0, 
+      0.8075
+     ], 
+     "axle_err": 0.0
+    }
+   }, 
+   "type": "ANSORI HL960 - 3.3 m3 GP bucket", 
+   "length_formula_error": 0.0, 
+   "clashes": [], 
+   "applied": true, 
+   "strokes_in_range": true, 
+   "wheels_ok": true, 
+   "expected_angles": [
+    46.457799999999999, 
+    -50.0, 
+    0.0
+   ]
+  }, 
+  {
+   "lowest_point": -0.0011000000000000001, 
+   "solids": 675, 
+   "bodies": 5, 
+   "state": "preset 8 Articulation straight (carry)", 
+   "effective_angles": [
+    -33.992400000000004, 
+    47.0, 
+    0.0
+   ], 
+   "measured_height": 3.5800000000000001, 
+   "reported": {
+    "Overall_Length": 8.0207999999999995, 
+    "Lift_Cylinder_Extension": 0.020899999999999998, 
+    "Wheelbase": 3.2999999999999998, 
+    "Steering_Cylinder_Extension": 0.33410000000000001, 
+    "Loader_Arm_Position": 3.2004999999999999, 
+    "Loader_Arm_Height": 0.46500000000000002, 
+    "Steering_Cylinder_Extension_Right": 0.33410000000000001, 
+    "Overall_Width": 2.8999999999999999, 
+    "Overall_Height": 3.5800000000000001, 
+    "Bucket_Position": 1.2600000000000000, 
+    "Tilt_Cylinder_Extension": 0.49430000000000002
+   }, 
+   "reported_errors": {}, 
+   "front_frame_err": 0.0, 
+   "steer_pin_err": 0.0, 
+   "ok": true, 
+   "revit": [], 
+   "measured_length": 8.0178999999999991, 
+   "height_formula_error": 0.0, 
+   "angles_ok": true, 
+   "wheels": {
+    "front": {
+     "zmin": -0.0011000000000000001, 
+     "centroid": [
+      1.6499999999999999, 
+      -0.0, 
+      0.8075
+     ], 
+     "axle_err": 0.0
+    }, 
+    "rear": {
+     "zmin": -0.0011000000000000001, 
+     "centroid": [
+      -1.6499999999999999, 
+      -0.0, 
+      0.8075
+     ], 
+     "axle_err": 0.0
+    }
+   }, 
+   "type": "ANSORI HL960 - 3.3 m3 GP bucket", 
+   "length_formula_error": 0.0028999999999999998, 
+   "clashes": [], 
+   "applied": true, 
+   "strokes_in_range": true, 
+   "wheels_ok": true, 
+   "expected_angles": [
+    -33.992400000000004, 
+    47.0, 
+    0.0
+   ]
+  }, 
+  {
+   "lowest_point": -0.0011000000000000001, 
+   "solids": 675, 
+   "bodies": 5, 
+   "state": "preset 9 Articulated left 40 deg (carry)", 
+   "effective_angles": [
+    -33.992400000000004, 
+    47.0, 
+    40.0
+   ], 
+   "measured_height": 3.5800000000000001, 
+   "reported": {
+    "Overall_Length": 8.0207999999999995, 
+    "Lift_Cylinder_Extension": 0.020899999999999998, 
+    "Wheelbase": 3.2999999999999998, 
+    "Steering_Cylinder_Extension": 0.0, 
+    "Loader_Arm_Position": 3.2004999999999999, 
+    "Loader_Arm_Height": 0.46500000000000002, 
+    "Steering_Cylinder_Extension_Right": 0.65549999999999997, 
+    "Overall_Width": 2.8999999999999999, 
+    "Overall_Height": 3.5800000000000001, 
+    "Bucket_Position": 1.2600000000000000, 
+    "Tilt_Cylinder_Extension": 0.49430000000000002
+   }, 
+   "reported_errors": {}, 
+   "front_frame_err": 0.0, 
+   "steer_pin_err": 0.0, 
+   "ok": true, 
+   "revit": [], 
+   "height_formula_error": 0.0, 
+   "angles_ok": true, 
+   "wheels": {
+    "front": {
+     "zmin": -0.0011000000000000001, 
+     "centroid": [
+      1.2640000000000000, 
+      1.0606000000000000, 
+      0.8075
+     ], 
+     "axle_err": 0.0
+    }, 
+    "rear": {
+     "zmin": -0.0011000000000000001, 
+     "centroid": [
+      -1.6499999999999999, 
+      -0.0, 
+      0.8075
+     ], 
+     "axle_err": 0.0
+    }
+   }, 
+   "type": "ANSORI HL960 - 3.3 m3 GP bucket", 
+   "clashes": [], 
+   "applied": true, 
+   "strokes_in_range": true, 
+   "wheels_ok": true, 
+   "expected_angles": [
+    -33.992400000000004, 
+    47.0, 
+    40.0
+   ]
+  }, 
+  {
+   "lowest_point": -0.0011000000000000001, 
+   "solids": 675, 
+   "bodies": 5, 
+   "state": "preset 10 Articulated right 40 deg (carry)", 
+   "effective_angles": [
+    -33.992400000000004, 
+    47.0, 
+    -40.0
+   ], 
+   "measured_height": 3.5800000000000001, 
+   "reported": {
+    "Overall_Length": 8.0207999999999995, 
+    "Lift_Cylinder_Extension": 0.020899999999999998, 
+    "Wheelbase": 3.2999999999999998, 
+    "Steering_Cylinder_Extension": 0.65549999999999997, 
+    "Loader_Arm_Position": 3.2004999999999999, 
+    "Loader_Arm_Height": 0.46500000000000002, 
+    "Steering_Cylinder_Extension_Right": 0.0, 
+    "Overall_Width": 2.8999999999999999, 
+    "Overall_Height": 3.5800000000000001, 
+    "Bucket_Position": 1.2600000000000000, 
+    "Tilt_Cylinder_Extension": 0.49430000000000002
+   }, 
+   "reported_errors": {}, 
+   "front_frame_err": 0.0, 
+   "steer_pin_err": 0.0, 
+   "ok": true, 
+   "revit": [], 
+   "height_formula_error": 0.0, 
+   "angles_ok": true, 
+   "wheels": {
+    "front": {
+     "zmin": -0.0011000000000000001, 
+     "centroid": [
+      1.2640000000000000, 
+      -1.0606000000000000, 
+      0.8075
+     ], 
+     "axle_err": 0.0
+    }, 
+    "rear": {
+     "zmin": -0.0011000000000000001, 
+     "centroid": [
+      -1.6499999999999999, 
+      -0.0, 
+      0.8075
+     ], 
+     "axle_err": 0.0
+    }
+   }, 
+   "type": "ANSORI HL960 - 3.3 m3 GP bucket", 
+   "clashes": [], 
+   "applied": true, 
+   "strokes_in_range": true, 
+   "wheels_ok": true, 
+   "expected_angles": [
+    -33.992400000000004, 
+    47.0, 
+    -40.0
+   ]
+  }, 
+  {
+   "lowest_point": -0.0011000000000000001, 
+   "solids": 675, 
+   "bodies": 5, 
+   "state": "preset 1", 
+   "effective_angles": [
+    -35.592100000000002, 
+    0.0, 
+    0.0
+   ], 
+   "measured_height": 3.5800000000000001, 
+   "reported": {
+    "Overall_Length": 8.0974000000000004, 
+    "Lift_Cylinder_Extension": 0.0, 
+    "Wheelbase": 3.2999999999999998, 
+    "Steering_Cylinder_Extension": 0.33410000000000001, 
+    "Loader_Arm_Position": 3.1554000000000002, 
+    "Loader_Arm_Height": 0.40000000000000002, 
+    "Steering_Cylinder_Extension_Right": 0.33410000000000001, 
+    "Overall_Width": 2.8999999999999999, 
+    "Overall_Height": 3.5800000000000001, 
+    "Bucket_Position": -0.0, 
+    "Tilt_Cylinder_Extension": 0.2903
+   }, 
+   "reported_errors": {}, 
+   "front_frame_err": 0.0, 
+   "steer_pin_err": 0.0, 
+   "ok": true, 
+   "revit": [], 
+   "measured_length": 8.0974000000000004, 
+   "height_formula_error": 0.0, 
+   "angles_ok": true, 
+   "wheels": {
+    "front": {
+     "zmin": -0.0011000000000000001, 
+     "centroid": [
+      1.6499999999999999, 
+      -0.0, 
+      0.8075
+     ], 
+     "axle_err": 0.0
+    }, 
+    "rear": {
+     "zmin": -0.0011000000000000001, 
+     "centroid": [
+      -1.6499999999999999, 
+      -0.0, 
+      0.8075
+     ], 
+     "axle_err": 0.0
+    }
+   }, 
+   "type": "ANSORI HL960 - 3.0 m3 GP bucket", 
+   "length_formula_error": 0.0, 
+   "clashes": [], 
+   "applied": true, 
+   "strokes_in_range": true, 
+   "wheels_ok": true, 
+   "expected_angles": [
+    -35.592100000000002, 
+    0.0, 
+    0.0
+   ]
+  }, 
+  {
+   "lowest_point": -0.0011000000000000001, 
+   "solids": 675, 
+   "bodies": 5, 
+   "state": "preset 3", 
+   "effective_angles": [
+    46.457799999999999, 
+    40.0, 
+    0.0
+   ], 
+   "measured_height": 5.3708000000000000, 
+   "reported": {
+    "Overall_Length": 7.6722000000000001, 
+    "Lift_Cylinder_Extension": 0.7651, 
+    "Wheelbase": 3.2999999999999998, 
+    "Steering_Cylinder_Extension": 0.33410000000000001, 
+    "Loader_Arm_Position": 2.8029999999999999, 
+    "Loader_Arm_Height": 4.1050000000000004, 
+    "Steering_Cylinder_Extension_Right": 0.33410000000000001, 
+    "Overall_Width": 2.8999999999999999, 
+    "Overall_Height": 5.3708000000000000, 
+    "Bucket_Position": 4.7049000000000003, 
+    "Tilt_Cylinder_Extension": 0.30880000000000002
+   }, 
+   "reported_errors": {}, 
+   "front_frame_err": 0.0, 
+   "steer_pin_err": 0.0, 
+   "ok": true, 
+   "revit": [], 
+   "measured_length": 7.6696999999999997, 
+   "height_formula_error": -0.0, 
+   "angles_ok": true, 
+   "wheels": {
+    "front": {
+     "zmin": -0.0011000000000000001, 
+     "centroid": [
+      1.6499999999999999, 
+      -0.0, 
+      0.8075
+     ], 
+     "axle_err": 0.0
+    }, 
+    "rear": {
+     "zmin": -0.0011000000000000001, 
+     "centroid": [
+      -1.6499999999999999, 
+      -0.0, 
+      0.8075
+     ], 
+     "axle_err": 0.0
+    }
+   }, 
+   "type": "ANSORI HL960 - 3.0 m3 GP bucket", 
+   "length_formula_error": 0.0025000000000000001, 
+   "clashes": [], 
+   "applied": true, 
+   "strokes_in_range": true, 
+   "wheels_ok": true, 
+   "expected_angles": [
+    46.457799999999999, 
+    40.0, 
+    0.0
+   ]
+  }, 
+  {
+   "lowest_point": -0.0011000000000000001, 
+   "solids": 675, 
+   "bodies": 5, 
+   "state": "preset 6", 
+   "effective_angles": [
+    -35.592100000000002, 
+    42.0, 
+    0.0
+   ], 
+   "measured_height": 3.5800000000000001, 
+   "reported": {
+    "Overall_Length": 8.0029000000000003, 
+    "Lift_Cylinder_Extension": 0.0, 
+    "Wheelbase": 3.2999999999999998, 
+    "Steering_Cylinder_Extension": 0.33410000000000001, 
+    "Loader_Arm_Position": 3.1554000000000002, 
+    "Loader_Arm_Height": 0.40000000000000002, 
+    "Steering_Cylinder_Extension_Right": 0.33410000000000001, 
+    "Overall_Width": 2.8999999999999999, 
+    "Overall_Height": 3.5800000000000001, 
+    "Bucket_Position": 1.0462000000000000, 
+    "Tilt_Cylinder_Extension": 0.48039999999999999
+   }, 
+   "reported_errors": {}, 
+   "front_frame_err": 0.0, 
+   "steer_pin_err": 0.0, 
+   "ok": true, 
+   "revit": [], 
+   "measured_length": 8.0001999999999995, 
+   "height_formula_error": 0.0, 
+   "angles_ok": true, 
+   "wheels": {
+    "front": {
+     "zmin": -0.0011000000000000001, 
+     "centroid": [
+      1.6499999999999999, 
+      -0.0, 
+      0.8075
+     ], 
+     "axle_err": 0.0
+    }, 
+    "rear": {
+     "zmin": -0.0011000000000000001, 
+     "centroid": [
+      -1.6499999999999999, 
+      -0.0, 
+      0.8075
+     ], 
+     "axle_err": 0.0
+    }
+   }, 
+   "type": "ANSORI HL960 - 3.0 m3 GP bucket", 
+   "length_formula_error": 0.0027000000000000001, 
+   "clashes": [], 
+   "applied": true, 
+   "strokes_in_range": true, 
+   "wheels_ok": true, 
+   "expected_angles": [
+    -35.592100000000002, 
+    42.0, 
+    0.0
+   ]
+  }, 
+  {
+   "lowest_point": -0.0011000000000000001, 
+   "solids": 675, 
+   "bodies": 5, 
+   "state": "preset 7", 
+   "effective_angles": [
+    46.457799999999999, 
+    -50.0, 
+    0.0
+   ], 
+   "measured_height": 4.5968999999999998, 
+   "reported": {
+    "Overall_Length": 7.6007999999999996, 
+    "Lift_Cylinder_Extension": 0.7651, 
+    "Wheelbase": 3.2999999999999998, 
+    "Steering_Cylinder_Extension": 0.33410000000000001, 
+    "Loader_Arm_Position": 2.8029999999999999, 
+    "Loader_Arm_Height": 4.1050000000000004, 
+    "Steering_Cylinder_Extension_Right": 0.33410000000000001, 
+    "Overall_Width": 2.8999999999999999, 
+    "Overall_Height": 4.5968999999999998, 
+    "Bucket_Position": 2.7677999999999998, 
+    "Tilt_Cylinder_Extension": 0.054699999999999999
+   }, 
+   "reported_errors": {}, 
+   "front_frame_err": 0.0, 
+   "steer_pin_err": 0.0, 
+   "ok": true, 
+   "revit": [], 
+   "measured_length": 7.6007999999999996, 
+   "height_formula_error": 0.0, 
+   "angles_ok": true, 
+   "wheels": {
+    "front": {
+     "zmin": -0.0011000000000000001, 
+     "centroid": [
+      1.6499999999999999, 
+      -0.0, 
+      0.8075
+     ], 
+     "axle_err": 0.0
+    }, 
+    "rear": {
+     "zmin": -0.0011000000000000001, 
+     "centroid": [
+      -1.6499999999999999, 
+      -0.0, 
+      0.8075
+     ], 
+     "axle_err": 0.0
+    }
+   }, 
+   "type": "ANSORI HL960 - 3.0 m3 GP bucket", 
+   "length_formula_error": -0.0, 
+   "clashes": [], 
+   "applied": true, 
+   "strokes_in_range": true, 
+   "wheels_ok": true, 
+   "expected_angles": [
+    46.457799999999999, 
+    -50.0, 
+    0.0
+   ]
+  }, 
+  {
+   "lowest_point": -0.0011000000000000001, 
+   "solids": 675, 
+   "bodies": 5, 
+   "state": "preset 1", 
+   "effective_angles": [
+    -35.592100000000002, 
+    0.0, 
+    0.0
+   ], 
+   "measured_height": 3.5800000000000001, 
+   "reported": {
+    "Overall_Length": 8.1974000000000000, 
+    "Lift_Cylinder_Extension": 0.0, 
+    "Wheelbase": 3.2999999999999998, 
+    "Steering_Cylinder_Extension": 0.33410000000000001, 
+    "Loader_Arm_Position": 3.1554000000000002, 
+    "Loader_Arm_Height": 0.40000000000000002, 
+    "Steering_Cylinder_Extension_Right": 0.33410000000000001, 
+    "Overall_Width": 2.8999999999999999, 
+    "Overall_Height": 3.5800000000000001, 
+    "Bucket_Position": -0.0, 
+    "Tilt_Cylinder_Extension": 0.2903
+   }, 
+   "reported_errors": {}, 
+   "front_frame_err": 0.0, 
+   "steer_pin_err": 0.0, 
+   "ok": true, 
+   "revit": [], 
+   "measured_length": 8.1974000000000000, 
+   "height_formula_error": 0.0, 
+   "angles_ok": true, 
+   "wheels": {
+    "front": {
+     "zmin": -0.0011000000000000001, 
+     "centroid": [
+      1.6499999999999999, 
+      -0.0, 
+      0.8075
+     ], 
+     "axle_err": 0.0
+    }, 
+    "rear": {
+     "zmin": -0.0011000000000000001, 
+     "centroid": [
+      -1.6499999999999999, 
+      -0.0, 
+      0.8075
+     ], 
+     "axle_err": 0.0
+    }
+   }, 
+   "type": "ANSORI HL960 - 3.6 m3 GP bucket", 
+   "length_formula_error": 0.0, 
+   "clashes": [], 
+   "applied": true, 
+   "strokes_in_range": true, 
+   "wheels_ok": true, 
+   "expected_angles": [
+    -35.592100000000002, 
+    0.0, 
+    0.0
+   ]
+  }, 
+  {
+   "lowest_point": -0.0011000000000000001, 
+   "solids": 675, 
+   "bodies": 5, 
+   "state": "preset 3", 
+   "effective_angles": [
+    46.457799999999999, 
+    40.0, 
+    0.0
+   ], 
+   "measured_height": 5.5033000000000003, 
+   "reported": {
+    "Overall_Length": 7.7488000000000001, 
+    "Lift_Cylinder_Extension": 0.7651, 
+    "Wheelbase": 3.2999999999999998, 
+    "Steering_Cylinder_Extension": 0.33410000000000001, 
+    "Loader_Arm_Position": 2.8029999999999999, 
+    "Loader_Arm_Height": 4.1050000000000004, 
+    "Steering_Cylinder_Extension_Right": 0.33410000000000001, 
+    "Overall_Width": 2.8999999999999999, 
+    "Overall_Height": 5.5033000000000003, 
+    "Bucket_Position": 4.7691999999999997, 
+    "Tilt_Cylinder_Extension": 0.30880000000000002
+   }, 
+   "reported_errors": {}, 
+   "front_frame_err": 0.0, 
+   "steer_pin_err": 0.0, 
+   "ok": true, 
+   "revit": [], 
+   "measured_length": 7.7462999999999997, 
+   "height_formula_error": -0.0, 
+   "angles_ok": true, 
+   "wheels": {
+    "front": {
+     "zmin": -0.0011000000000000001, 
+     "centroid": [
+      1.6499999999999999, 
+      -0.0, 
+      0.8075
+     ], 
+     "axle_err": 0.0
+    }, 
+    "rear": {
+     "zmin": -0.0011000000000000001, 
+     "centroid": [
+      -1.6499999999999999, 
+      -0.0, 
+      0.8075
+     ], 
+     "axle_err": 0.0
+    }
+   }, 
+   "type": "ANSORI HL960 - 3.6 m3 GP bucket", 
+   "length_formula_error": 0.0025000000000000001, 
+   "clashes": [], 
+   "applied": true, 
+   "strokes_in_range": true, 
+   "wheels_ok": true, 
+   "expected_angles": [
+    46.457799999999999, 
+    40.0, 
+    0.0
+   ]
+  }, 
+  {
+   "lowest_point": -0.0011000000000000001, 
+   "solids": 675, 
+   "bodies": 5, 
+   "state": "preset 6", 
+   "effective_angles": [
+    -35.592100000000002, 
+    42.0, 
+    0.0
+   ], 
+   "measured_height": 3.5800000000000001, 
+   "reported": {
+    "Overall_Length": 8.0771999999999995, 
+    "Lift_Cylinder_Extension": 0.0, 
+    "Wheelbase": 3.2999999999999998, 
+    "Steering_Cylinder_Extension": 0.33410000000000001, 
+    "Loader_Arm_Position": 3.1554000000000002, 
+    "Loader_Arm_Height": 0.40000000000000002, 
+    "Steering_Cylinder_Extension_Right": 0.33410000000000001, 
+    "Overall_Width": 2.8999999999999999, 
+    "Overall_Height": 3.5800000000000001, 
+    "Bucket_Position": 1.1131000000000000, 
+    "Tilt_Cylinder_Extension": 0.48039999999999999
+   }, 
+   "reported_errors": {}, 
+   "front_frame_err": 0.0, 
+   "steer_pin_err": 0.0, 
+   "ok": true, 
+   "revit": [], 
+   "measured_length": 8.0745000000000005, 
+   "height_formula_error": 0.0, 
+   "angles_ok": true, 
+   "wheels": {
+    "front": {
+     "zmin": -0.0011000000000000001, 
+     "centroid": [
+      1.6499999999999999, 
+      -0.0, 
+      0.8075
+     ], 
+     "axle_err": 0.0
+    }, 
+    "rear": {
+     "zmin": -0.0011000000000000001, 
+     "centroid": [
+      -1.6499999999999999, 
+      -0.0, 
+      0.8075
+     ], 
+     "axle_err": 0.0
+    }
+   }, 
+   "type": "ANSORI HL960 - 3.6 m3 GP bucket", 
+   "length_formula_error": 0.0027000000000000001, 
+   "clashes": [], 
+   "applied": true, 
+   "strokes_in_range": true, 
+   "wheels_ok": true, 
+   "expected_angles": [
+    -35.592100000000002, 
+    42.0, 
+    0.0
+   ]
+  }, 
+  {
+   "lowest_point": -0.0011000000000000001, 
+   "solids": 675, 
+   "bodies": 5, 
+   "state": "preset 7", 
+   "effective_angles": [
+    46.457799999999999, 
+    -50.0, 
+    0.0
+   ], 
+   "measured_height": 4.5968999999999998, 
+   "reported": {
+    "Overall_Length": 7.7332999999999998, 
+    "Lift_Cylinder_Extension": 0.7651, 
+    "Wheelbase": 3.2999999999999998, 
+    "Steering_Cylinder_Extension": 0.33410000000000001, 
+    "Loader_Arm_Position": 2.8029999999999999, 
+    "Loader_Arm_Height": 4.1050000000000004, 
+    "Steering_Cylinder_Extension_Right": 0.33410000000000001, 
+    "Overall_Width": 2.8999999999999999, 
+    "Overall_Height": 4.5968999999999998, 
+    "Bucket_Position": 2.6911999999999998, 
+    "Tilt_Cylinder_Extension": 0.054699999999999999
+   }, 
+   "reported_errors": {}, 
+   "front_frame_err": 0.0, 
+   "steer_pin_err": 0.0, 
+   "ok": true, 
+   "revit": [], 
+   "measured_length": 7.7332999999999998, 
+   "height_formula_error": 0.0, 
+   "angles_ok": true, 
+   "wheels": {
+    "front": {
+     "zmin": -0.0011000000000000001, 
+     "centroid": [
+      1.6499999999999999, 
+      -0.0, 
+      0.8075
+     ], 
+     "axle_err": 0.0
+    }, 
+    "rear": {
+     "zmin": -0.0011000000000000001, 
+     "centroid": [
+      -1.6499999999999999, 
+      -0.0, 
+      0.8075
+     ], 
+     "axle_err": 0.0
+    }
+   }, 
+   "type": "ANSORI HL960 - 3.6 m3 GP bucket", 
+   "length_formula_error": -0.0, 
+   "clashes": [], 
+   "applied": true, 
+   "strokes_in_range": true, 
+   "wheels_ok": true, 
+   "expected_angles": [
+    46.457799999999999, 
+    -50.0, 
+    0.0
+   ]
+  }
+ ]
+}
